@@ -1,0 +1,2119 @@
+season,position,points,wins,driver_id,driver_name,driver_nationality,constructor
+1950,1,30,3,farina,Nino Farina,Italian,Alfa Romeo
+1950,2,27,3,fangio,Juan Fangio,Argentine,Alfa Romeo
+1950,3,24,0,fagioli,Luigi Fagioli,Italian,Alfa Romeo
+1950,4,13,0,rosier,Louis Rosier,French,Talbot-Lago
+1950,5,11,0,ascari,Alberto Ascari,Italian,Ferrari
+1950,6,9,1,parsons,Johnnie Parsons,American,Kurtis Kraft
+1950,7,6,0,holland,Bill Holland,American,Deidt
+1950,8,5,0,bira,Prince Bira,Thai,Maserati
+1950,9,4,0,whitehead,Peter Whitehead,British,Ferrari
+1950,10,4,0,chiron,Louis Chiron,Monegasque,Maserati
+1950,11,4,0,reg_parnell,Reg Parnell,British,Maserati
+1950,12,4,0,rose,Mauri Rose,American,Deidt
+1950,13,3,0,serafini,Dorino Serafini,Italian,Ferrari
+1950,14,3,0,cabantous,Yves Cabantous,French,Talbot-Lago
+1950,15,3,0,sommer,Raymond Sommer,French,Talbot-Lago
+1950,16,3,0,manzon,Robert Manzon,French,Simca
+1950,17,3,0,green,Cecil Green,American,Kurtis Kraft
+1950,18,3,0,etancelin,Philippe Étancelin,French,Talbot-Lago
+1950,19,2,0,bonetto,Felice Bonetto,Italian,Milano
+1950,20,1,0,chaboud,Eugène Chaboud,French,Talbot-Lago
+1950,21,1,0,bettenhausen,Tony Bettenhausen,American,Deidt
+1950,22,1,0,chitwood,Joie Chitwood,American,Kurtis Kraft
+1950,,0,0,graffenried,Toulo de Graffenried,Swiss,Maserati
+1950,,0,0,gerard,Bob Gerard,British,ERA
+1950,,0,0,villoresi,Luigi Villoresi,Italian,Ferrari
+1950,,0,0,wallard,Lee Wallard,American,Moore
+1950,,0,0,pozzi,Charles Pozzi,French,Talbot-Lago
+1950,,0,0,claes,Johnny Claes,Belgian,Talbot-Lago
+1950,,0,0,levegh,Pierre Levegh,French,Talbot-Lago
+1950,,0,0,harrison,Cuth Harrison,British,ERA
+1951,1,31,3,fangio,Juan Fangio,Argentine,Alfa Romeo
+1951,2,25,2,ascari,Alberto Ascari,Italian,Ferrari
+1951,3,24,1,gonzalez,José Froilán González,Argentine,Ferrari
+1951,4,19,1,farina,Nino Farina,Italian,Alfa Romeo
+1951,5,15,0,villoresi,Luigi Villoresi,Italian,Ferrari
+1951,6,10,0,taruffi,Piero Taruffi,Italian,Ferrari
+1951,7,9,1,wallard,Lee Wallard,American,Kurtis Kraft
+1951,8,7,0,bonetto,Felice Bonetto,Italian,Alfa Romeo
+1951,9,6,0,nazaruk,Mike Nazaruk,American,Kurtis Kraft
+1951,10,5,0,reg_parnell,Reg Parnell,British,BRM
+1951,11,4,1,fagioli,Luigi Fagioli,Italian,Alfa Romeo
+1951,12,3,0,sanesi,Consalvo Sanesi,Italian,Alfa Romeo
+1951,13,3,0,rosier,Louis Rosier,French,Talbot-Lago
+1951,14,3,0,linden,Andy Linden,American,Sherman
+1951,15,2,0,mcgrath,Jack McGrath,American,Kurtis Kraft
+1951,16,2,0,ayulo,Manny Ayulo,American,Kurtis Kraft
+1951,17,2,0,graffenried,Toulo de Graffenried,Swiss,Maserati
+1951,18,2,0,cabantous,Yves Cabantous,French,Talbot-Lago
+1951,19,2,0,ball,Bobby Ball,American,Schroeder
+1951,,0,0,chiron,Louis Chiron,Monegasque,Talbot-Lago
+1951,,0,0,fischer,Rudi Fischer,Swiss,Ferrari
+1951,,0,0,simon,André Simon,French,Simca
+1951,,0,0,banks,Henry Banks,American,Moore
+1951,,0,0,andre_pilette,André Pilette,Belgian,Talbot-Lago
+1951,,0,0,manzon,Robert Manzon,French,Simca
+1951,,0,0,claes,Johnny Claes,Belgian,Talbot-Lago
+1951,,0,0,forberg,Carl Forberg,American,Kurtis Kraft
+1951,,0,0,peter_walker,Peter Walker,British,BRM
+1951,,0,0,levegh,Pierre Levegh,French,Talbot-Lago
+1951,,0,0,etancelin,Philippe Étancelin,French,Talbot-Lago
+1952,1,36,6,ascari,Alberto Ascari,Italian,Ferrari
+1952,2,24,0,farina,Nino Farina,Italian,Ferrari
+1952,3,22,1,taruffi,Piero Taruffi,Italian,Ferrari
+1952,4,10,0,fischer,Rudi Fischer,Swiss,Ferrari
+1952,5,10,0,hawthorn,Mike Hawthorn,British,Cooper
+1952,6,9,0,manzon,Robert Manzon,French,Gordini
+1952,7,8,1,ruttman,Troy Ruttman,American,Kuzma
+1952,8,8,0,villoresi,Luigi Villoresi,Italian,Ferrari
+1952,9,6.5,0,gonzalez,José Froilán González,Argentine,Maserati
+1952,10,6,0,rathmann,Jim Rathmann,American,Kurtis Kraft
+1952,11,6,0,behra,Jean Behra,French,Gordini
+1952,12,4,0,hanks,Sam Hanks,American,Kurtis Kraft
+1952,13,3,0,wharton,Ken Wharton,British,Cooper
+1952,14,3,0,poore,Dennis Poore,British,Connaught
+1952,15,3,0,darter,Duane Carter,American,Lesovsky
+1952,16,2,0,alan_brown,Alan Brown,British,Cooper
+1952,17,2,0,trintignant,Maurice Trintignant,French,Gordini
+1952,18,2,0,frere,Paul Frère,Belgian,Simca
+1952,19,2,0,bonetto,Felice Bonetto,Italian,Maserati
+1952,20,2,0,cross,Art Cross,American,Kurtis Kraft
+1952,21,2,0,thompson,Eric Thompson,British,Connaught
+1952,22,1,0,vukovich,Bill Vukovich,American,Kurtis Kraft
+1952,,0,0,laurent,Roger Laurent,Belgian,Ferrari
+1952,,0,0,graffenried,Toulo de Graffenried,Swiss,Maserati
+1952,,0,0,simon,André Simon,French,Ferrari
+1952,,0,0,collins,Peter Collins,British,HWM
+1952,,0,0,bryan,Jimmy Bryan,American,Kurtis Kraft
+1952,,0,0,hirt,Peter Hirt,Swiss,Ferrari
+1952,,0,0,tornaco,Charles de Tornaco,Belgian,Ferrari
+1952,,0,0,duncan_hamilton,Duncan Hamilton,British,HWM
+1953,1,34.5,5,ascari,Alberto Ascari,Italian,Ferrari
+1953,2,28,1,fangio,Juan Fangio,Argentine,Maserati
+1953,3,26,1,farina,Nino Farina,Italian,Ferrari
+1953,4,19,1,hawthorn,Mike Hawthorn,British,Ferrari
+1953,5,17,0,villoresi,Luigi Villoresi,Italian,Ferrari
+1953,6,13.5,0,gonzalez,José Froilán González,Argentine,Maserati
+1953,7,9,1,vukovich,Bill Vukovich,American,Kurtis Kraft
+1953,8,7,0,graffenried,Toulo de Graffenried,Swiss,Maserati
+1953,9,6.5,0,bonetto,Felice Bonetto,Italian,Maserati
+1953,10,6,0,cross,Art Cross,American,Kurtis Kraft
+1953,11,4,0,marimon,Onofre Marimón,Argentine,Maserati
+1953,12,4,0,trintignant,Maurice Trintignant,French,Gordini
+1953,13,2,0,darter,Duane Carter,American,Lesovsky
+1953,14,2,0,hanks,Sam Hanks,American,Kurtis Kraft
+1953,15,2,0,galvez,Oscar Gálvez,Argentine,Maserati
+1953,16,2,0,mcgrath,Jack McGrath,American,Kurtis Kraft
+1953,17,2,0,lang,Hermann Lang,German,Maserati
+1953,18,1.5,0,paul_russo,Paul Russo,American,Kurtis Kraft
+1953,19,1.5,0,agabashian,Fred Agabashian,American,Kurtis Kraft
+1953,,0,0,moss,Stirling Moss,British,Cooper
+1953,,0,0,behra,Jean Behra,French,Gordini
+1953,,0,0,mieres,Roberto Mieres,Argentine,Gordini
+1953,,0,0,daywalt,Jimmy Daywalt,American,Kurtis Kraft
+1953,,0,0,schell,Harry Schell,American,Gordini
+1953,,0,0,rosier,Louis Rosier,French,Ferrari
+1953,,0,0,wharton,Ken Wharton,British,Cooper
+1953,,0,0,bira,Prince Bira,Thai,Maserati
+1953,,0,0,swaters,Jacques Swaters,American,Ferrari
+1953,,0,0,johnson,Eddie Johnson,American,Kurtis Kraft
+1953,,0,0,rathmann,Jim Rathmann,American,Kurtis Kraft
+1954,1,42,6,fangio,Juan Fangio,Argentine,Mercedes
+1954,2,25.14,1,gonzalez,José Froilán González,Argentine,Ferrari
+1954,3,24.64,1,hawthorn,Mike Hawthorn,British,Ferrari
+1954,4,17,0,trintignant,Maurice Trintignant,French,Ferrari
+1954,5,12,0,kling,Karl Kling,German,Mercedes
+1954,6,8,1,vukovich,Bill Vukovich,American,Kurtis Kraft
+1954,7,8,0,herrmann,Hans Herrmann,German,Mercedes
+1954,8,6,0,farina,Nino Farina,Italian,Ferrari
+1954,9,6,0,musso,Luigi Musso,Italian,Maserati
+1954,10,6,0,bryan,Jimmy Bryan,American,Kuzma
+1954,11,6,0,mieres,Roberto Mieres,Argentine,Maserati
+1954,12,5,0,mcgrath,Jack McGrath,American,Kurtis Kraft
+1954,13,4.14,0,moss,Stirling Moss,British,Maserati
+1954,14,4.14,0,marimon,Onofre Marimón,Argentine,Maserati
+1954,15,4,0,manzon,Robert Manzon,French,Ferrari
+1954,16,4,0,mantovani,Sergio Mantovani,Italian,Maserati
+1954,17,3,0,bira,Prince Bira,Thai,Maserati
+1954,18,2,0,maglioli,Umberto Maglioli,Italian,Ferrari
+1954,19,2,0,andre_pilette,André Pilette,Belgian,Gordini
+1954,20,2,0,villoresi,Luigi Villoresi,Italian,Lancia
+1954,21,2,0,bayol,Élie Bayol,French,Gordini
+1954,22,2,0,nazaruk,Mike Nazaruk,American,Kurtis Kraft
+1954,23,1.5,0,darter,Duane Carter,American,Kurtis Kraft
+1954,24,1.5,0,ruttman,Troy Ruttman,American,Kurtis Kraft
+1954,25,1.1400000000000001,0,ascari,Alberto Ascari,Italian,Lancia
+1954,26,0.14,0,behra,Jean Behra,French,Gordini
+1954,,0,0,schell,Harry Schell,American,Maserati
+1954,,0,0,wharton,Ken Wharton,British,Maserati
+1954,,0,0,wacker,Fred Wacker,American,Gordini
+1954,,0,0,agabashian,Fred Agabashian,American,Kurtis Kraft
+1955,1,40,4,fangio,Juan Fangio,Argentine,Mercedes
+1955,2,23,1,moss,Stirling Moss,British,Mercedes
+1955,3,12,0,castellotti,Eugenio Castellotti,Italian,Ferrari
+1955,4,10,1,trintignant,Maurice Trintignant,French,Ferrari
+1955,5,9,0,farina,Nino Farina,Italian,Ferrari
+1955,6,9,0,taruffi,Piero Taruffi,Italian,Mercedes
+1955,7,8,1,sweikert,Bob Sweikert,American,Kurtis Kraft
+1955,8,7,0,mieres,Roberto Mieres,Argentine,Maserati
+1955,9,6,0,behra,Jean Behra,French,Maserati
+1955,10,6,0,musso,Luigi Musso,Italian,Maserati
+1955,11,5,0,kling,Karl Kling,German,Mercedes
+1955,12,4,0,davies,Jimmy Davies,American,Kurtis Kraft
+1955,13,3,0,bettenhausen,Tony Bettenhausen,American,Kurtis Kraft
+1955,14,3,0,paul_russo,Paul Russo,American,Kurtis Kraft
+1955,15,3,0,frere,Paul Frère,Belgian,Ferrari
+1955,16,3,0,thomson,Johnny Thomson,American,Kuzma
+1955,17,2,0,gonzalez,José Froilán González,Argentine,Ferrari
+1955,18,2,0,perdisa,Cesare Perdisa,Italian,Maserati
+1955,19,2,0,menditeguy,Carlos Menditeguy,Argentine,Maserati
+1955,20,2,0,villoresi,Luigi Villoresi,Italian,Ferrari
+1955,21,1.33,0,maglioli,Umberto Maglioli,Italian,Ferrari
+1955,22,1,0,herrmann,Hans Herrmann,German,Mercedes
+1955,23,1,0,faulkner,Walt Faulkner,American,Kurtis Kraft
+1955,24,1,0,homeier,Bill Homeier,American,Kurtis Kraft
+1955,25,1,0,vukovich,Bill Vukovich,American,Kurtis Kraft
+1955,,0,0,hawthorn,Mike Hawthorn,British,Ferrari
+1955,,0,0,schell,Harry Schell,American,Vanwall
+1955,,0,0,chiron,Louis Chiron,Monegasque,Lancia
+1955,,0,0,linden,Andy Linden,American,Kurtis Kraft
+1955,,0,0,pollet,Jacques Pollet,French,Gordini
+1956,1,30,3,fangio,Juan Fangio,Argentine,Ferrari
+1956,2,27,2,moss,Stirling Moss,British,Maserati
+1956,3,25,2,collins,Peter Collins,British,Ferrari
+1956,4,22,0,behra,Jean Behra,French,Maserati
+1956,5,8,1,flaherty,Pat Flaherty,American,Watson
+1956,6,7.5,0,castellotti,Eugenio Castellotti,Italian,Ferrari
+1956,7,6,0,hanks,Sam Hanks,American,Kurtis Kraft
+1956,8,6,0,frere,Paul Frère,Belgian,Ferrari
+1956,9,6,0,godia,Paco Godia,Spanish,Maserati
+1956,10,5,0,fairman,Jack Fairman,British,Connaught
+1956,11,4,1,musso,Luigi Musso,Italian,Ferrari
+1956,12,4,0,hawthorn,Mike Hawthorn,British,Vanwall
+1956,13,4,0,flockhart,Ron Flockhart,British,Connaught
+1956,14,4,0,freeland,Don Freeland,American,Phillips
+1956,15,3,0,portago,Alfonso de Portago,Spanish,Ferrari
+1956,16,3,0,perdisa,Cesare Perdisa,Italian,Maserati
+1956,17,3,0,schell,Harry Schell,American,Maserati
+1956,18,3,0,parsons,Johnnie Parsons,American,Kurtis Kraft
+1956,19,2,0,rosier,Louis Rosier,French,Maserati
+1956,20,2,0,villoresi,Luigi Villoresi,Italian,Maserati
+1956,21,2,0,gould,Horace Gould,British,Maserati
+1956,22,2,0,ramos,Hernando da Silva Ramos,Brazilian,Maserati
+1956,23,2,0,gendebien,Olivier Gendebien,Belgian,Ferrari
+1956,24,2,0,dick_rathmann,Dick Rathmann,American,Kurtis Kraft
+1956,25,1.5,0,gerini,Gerino Gerini,Italian,Maserati
+1956,26,1.5,0,landi,Chico Landi,Brazilian,Maserati
+1956,27,1,0,paul_russo,Paul Russo,American,Kurtis Kraft
+1956,,0,0,andre_pilette,André Pilette,Belgian,Ferrari
+1956,,0,0,piotti,Luigi Piotti,Italian,Maserati
+1956,,0,0,oscar_gonzalez,Óscar González,Uruguayan,Maserati
+1957,1,40,4,fangio,Juan Fangio,Argentine,Maserati
+1957,2,25,3,moss,Stirling Moss,British,Vanwall
+1957,3,16,0,musso,Luigi Musso,Italian,Ferrari
+1957,4,13,0,hawthorn,Mike Hawthorn,British,Ferrari
+1957,5,11,1,brooks,Tony Brooks,British,Vanwall
+1957,6,10,0,gregory,Masten Gregory,American,Maserati
+1957,7,10,0,schell,Harry Schell,American,Maserati
+1957,8,8,1,hanks,Sam Hanks,American,Epperly
+1957,9,8,0,collins,Peter Collins,British,Ferrari
+1957,10,7,0,rathmann,Jim Rathmann,American,Epperly
+1957,11,6,0,behra,Jean Behra,French,Maserati
+1957,12,5,0,lewis-evans,Stuart Lewis-Evans,British,Vanwall
+1957,13,5,0,trintignant,Maurice Trintignant,French,Ferrari
+1957,14,4,0,trips,Wolfgang von Trips,German,Ferrari
+1957,15,4,0,menditeguy,Carlos Menditeguy,Argentine,Maserati
+1957,16,4,0,bryan,Jimmy Bryan,American,Kuzma
+1957,17,3,0,paul_russo,Paul Russo,American,Kurtis Kraft
+1957,18,2,0,salvadori,Roy Salvadori,British,Cooper
+1957,19,2,0,linden,Andy Linden,American,Kurtis Kraft
+1957,20,1,0,scarlatti,Giorgio Scarlatti,Italian,Maserati
+1957,21,1,0,gonzalez,José Froilán González,Argentine,Ferrari
+1957,22,1,0,portago,Alfonso de Portago,Spanish,Ferrari
+1957,,0,0,jack_brabham,Jack Brabham,Australian,Cooper
+1957,,0,0,perdisa,Cesare Perdisa,Italian,Ferrari
+1957,,0,0,boyd,Johnny Boyd,American,Kurtis Kraft
+1957,,0,0,gerard,Bob Gerard,British,Cooper
+1957,,0,0,bonnier,Jo Bonnier,Swedish,Maserati
+1957,,0,0,teague,Marshall Teague,American,Kurtis Kraft
+1957,,0,0,macdowel,Mike MacDowel,British,Cooper
+1957,,0,0,bueb,Ivor Bueb,British,Maserati
+1958,1,42,1,hawthorn,Mike Hawthorn,British,Ferrari
+1958,2,41,4,moss,Stirling Moss,British,Vanwall
+1958,3,24,3,brooks,Tony Brooks,British,Vanwall
+1958,4,15,0,salvadori,Roy Salvadori,British,Cooper
+1958,5,14,1,collins,Peter Collins,British,Ferrari
+1958,6,14,0,schell,Harry Schell,American,BRM
+1958,7,12,1,trintignant,Maurice Trintignant,French,BRM
+1958,8,12,0,musso,Luigi Musso,Italian,Ferrari
+1958,9,11,0,lewis-evans,Stuart Lewis-Evans,British,Vanwall
+1958,10,9,0,phil_hill,Phil Hill,American,Ferrari
+1958,11,9,0,trips,Wolfgang von Trips,German,Ferrari
+1958,12,9,0,behra,Jean Behra,French,BRM
+1958,13,8,1,bryan,Jimmy Bryan,American,Epperly
+1958,14,7,0,fangio,Juan Fangio,Argentine,Maserati
+1958,15,6,0,george_amick,George Amick,American,Epperly
+1958,16,4,0,boyd,Johnny Boyd,American,Kurtis Kraft
+1958,17,4,0,bettenhausen,Tony Bettenhausen,American,Epperly
+1958,18,3,0,jack_brabham,Jack Brabham,Australian,Cooper
+1958,19,3,0,allison,Cliff Allison,British,Maserati
+1958,20,3,0,bonnier,Jo Bonnier,Swedish,BRM
+1958,21,2,0,rathmann,Jim Rathmann,American,Epperly
+1958,,0,0,gregory,Masten Gregory,American,Maserati
+1958,,0,0,shelby,Carroll Shelby,American,Maserati
+1958,,0,0,mclaren,Bruce McLaren,New Zealander,Cooper
+1958,,0,0,hill,Graham Hill,British,Team Lotus
+1958,,0,0,gendebien,Olivier Gendebien,Belgian,Ferrari
+1958,,0,0,reece,Jimmy Reece,American,Watson
+1958,,0,0,barth,Edgar Barth,German,Porsche
+1958,,0,0,burgess,Ian Burgess,British,Cooper
+1958,,0,0,menditeguy,Carlos Menditeguy,Argentine,Maserati
+1959,1,31,2,jack_brabham,Jack Brabham,Australian,Cooper-Climax
+1959,2,27,2,brooks,Tony Brooks,British,Vanwall
+1959,3,25.5,2,moss,Stirling Moss,British,BRM
+1959,4,20,0,phil_hill,Phil Hill,American,Ferrari
+1959,5,19,0,trintignant,Maurice Trintignant,French,Cooper-Climax
+1959,6,16.5,1,mclaren,Bruce McLaren,New Zealander,Cooper-Climax
+1959,7,13,0,gurney,Dan Gurney,American,Ferrari
+1959,8,10,1,bonnier,Jo Bonnier,Swedish,BRM
+1959,9,10,0,gregory,Masten Gregory,American,Cooper-Climax
+1959,10,8,1,ward,Rodger Ward,American,Kurtis Kraft
+1959,11,6,0,rathmann,Jim Rathmann,American,Watson
+1959,12,5,0,thomson,Johnny Thomson,American,Lesovsky
+1959,13,5,0,schell,Harry Schell,American,Cooper-Climax
+1959,14,5,0,ireland,Innes Ireland,British,Team Lotus
+1959,15,3,0,gendebien,Olivier Gendebien,Belgian,Ferrari
+1959,16,3,0,bettenhausen,Tony Bettenhausen,American,Epperly
+1959,17,2,0,allison,Cliff Allison,British,Ferrari
+1959,18,2,0,behra,Jean Behra,French,Ferrari
+1959,19,2,0,goldsmith,Paul Goldsmith,American,Epperly
+1959,,0,0,salvadori,Roy Salvadori,British,Aston Martin
+1959,,0,0,flockhart,Ron Flockhart,British,BRM
+1959,,0,0,burgess,Ian Burgess,British,Cooper-Maserati
+1959,,0,0,trips,Wolfgang von Trips,German,Ferrari
+1959,,0,0,boyd,Johnny Boyd,American,Epperly
+1959,,0,0,hill,Graham Hill,British,Team Lotus
+1959,,0,0,darter,Duane Carter,American,Kurtis Kraft
+1959,,0,0,blanchard,Harry Blanchard,American,Porsche
+1959,,0,0,shelby,Carroll Shelby,American,Aston Martin
+1959,,0,0,scarlatti,Giorgio Scarlatti,Italian,Cooper-Climax
+1959,,0,0,stacey,Alan Stacey,British,Team Lotus
+1960,1,43,5,jack_brabham,Jack Brabham,Australian,Cooper-Climax
+1960,2,34,1,mclaren,Bruce McLaren,New Zealander,Cooper-Climax
+1960,3,19,2,moss,Stirling Moss,British,Team Lotus
+1960,4,18,0,ireland,Innes Ireland,British,Team Lotus
+1960,5,16,1,phil_hill,Phil Hill,American,Cooper-Climax
+1960,6,10,0,gendebien,Olivier Gendebien,Belgian,Cooper-Climax
+1960,7,10,0,trips,Wolfgang von Trips,German,Cooper-Maserati
+1960,8,8,1,rathmann,Jim Rathmann,American,Watson
+1960,9,8,0,ginther,Richie Ginther,American,Scarab
+1960,10,8,0,clark,Jim Clark,British,Team Lotus
+1960,11,7,0,brooks,Tony Brooks,British,Vanwall
+1960,12,6,0,surtees,John Surtees,British,Team Lotus
+1960,13,6,0,allison,Cliff Allison,British,Ferrari
+1960,14,6,0,ward,Rodger Ward,American,Watson
+1960,15,4,0,hill,Graham Hill,British,BRM
+1960,16,4,0,mairesse,Willy Mairesse,Belgian,Ferrari
+1960,17,4,0,goldsmith,Paul Goldsmith,American,Epperly
+1960,18,4,0,bonnier,Jo Bonnier,Swedish,BRM
+1960,19,3,0,henry_taylor,Henry Taylor,British,Cooper-Climax
+1960,20,3,0,menditeguy,Carlos Menditeguy,Argentine,Cooper-Maserati
+1960,21,3,0,branson,Don Branson,American,Phillips
+1960,22,3,0,cabianca,Giulio Cabianca,Italian,Cooper-Castellotti
+1960,23,2,0,thomson,Johnny Thomson,American,Lesovsky
+1960,24,1,0,bianchi,Lucien Bianchi,Belgian,Cooper-Climax
+1960,25,1,0,flockhart,Ron Flockhart,British,Cooper-Climax
+1960,26,1,0,johnson,Eddie Johnson,American,Trevis
+1960,27,1,0,herrmann,Hans Herrmann,German,Porsche
+1960,,0,0,trintignant,Maurice Trintignant,French,Aston Martin
+1960,,0,0,ruby,Lloyd Ruby,American,Watson
+1960,,0,0,barth,Edgar Barth,German,Porsche
+1961,1,34,2,phil_hill,Phil Hill,American,Ferrari
+1961,2,33,2,trips,Wolfgang von Trips,German,Ferrari
+1961,3,21,2,moss,Stirling Moss,British,Ferguson
+1961,4,21,0,gurney,Dan Gurney,American,Porsche
+1961,5,16,0,ginther,Richie Ginther,American,Ferrari
+1961,6,12,1,ireland,Innes Ireland,British,Lotus-Climax
+1961,7,11,0,clark,Jim Clark,British,Lotus-Climax
+1961,8,11,0,mclaren,Bruce McLaren,New Zealander,Cooper-Climax
+1961,9,9,1,baghetti,Giancarlo Baghetti,Italian,Ferrari
+1961,10,6,0,brooks,Tony Brooks,British,BRM
+1961,11,4,0,jack_brabham,Jack Brabham,Australian,Cooper-Climax
+1961,12,4,0,surtees,John Surtees,British,Cooper-Climax
+1961,13,3,0,lewis,Jackie Lewis,British,Cooper-Climax
+1961,14,3,0,gendebien,Olivier Gendebien,Belgian,Lotus-Climax
+1961,15,3,0,bonnier,Jo Bonnier,Swedish,Porsche
+1961,16,3,0,hill,Graham Hill,British,BRM
+1961,17,2,0,salvadori,Roy Salvadori,British,Cooper-Climax
+1961,,0,0,trintignant,Maurice Trintignant,French,Cooper-Maserati
+1961,,0,0,beaufort,Carel Godin de Beaufort,Dutch,Porsche
+1961,,0,0,bandini,Lorenzo Bandini,Italian,Cooper-Maserati
+1961,,0,0,allison,Cliff Allison,British,Lotus-Climax
+1961,,0,0,penske,Roger Penske,American,Cooper-Climax
+1961,,0,0,herrmann,Hans Herrmann,German,Porsche
+1961,,0,0,ryan,Peter Ryan,Canadian,Lotus-Climax
+1961,,0,0,gregory,Masten Gregory,American,Lotus-Climax
+1961,,0,0,henry_taylor,Henry Taylor,British,Lotus-Climax
+1961,,0,0,parnell,Tim Parnell,British,Lotus-Climax
+1961,,0,0,sharp,Hap Sharp,American,Cooper-Climax
+1961,,0,0,maggs,Tony Maggs,South African,Lotus-Climax
+1961,,0,0,may,Michael May,Swiss,Lotus-Climax
+1962,1,42,4,hill,Graham Hill,British,BRM
+1962,2,30,3,clark,Jim Clark,British,Lotus-Climax
+1962,3,27,1,mclaren,Bruce McLaren,New Zealander,Cooper-Climax
+1962,4,19,0,surtees,John Surtees,British,Lola
+1962,5,15,1,gurney,Dan Gurney,American,Lotus-BRM
+1962,6,14,0,phil_hill,Phil Hill,American,Ferrari
+1962,7,13,0,maggs,Tony Maggs,South African,Cooper-Climax
+1962,8,10,0,ginther,Richie Ginther,American,BRM
+1962,9,9,0,jack_brabham,Jack Brabham,Australian,Brabham
+1962,10,6,0,trevor_taylor,Trevor Taylor,British,Lotus-Climax
+1962,11,5,0,baghetti,Giancarlo Baghetti,Italian,Ferrari
+1962,12,4,0,bandini,Lorenzo Bandini,Italian,Ferrari
+1962,13,4,0,ricardo_rodriguez,Ricardo Rodríguez,Mexican,Ferrari
+1962,14,3,0,mairesse,Willy Mairesse,Belgian,Ferrari
+1962,15,3,0,bonnier,Jo Bonnier,Swedish,Porsche
+1962,16,2,0,ireland,Innes Ireland,British,Lotus-Climax
+1962,17,2,0,beaufort,Carel Godin de Beaufort,Dutch,Porsche
+1962,18,1,0,gregory,Masten Gregory,American,Lotus-BRM
+1962,19,1,0,lederle,Neville Lederle,South African,Lotus-Climax
+1962,,0,0,trintignant,Maurice Trintignant,French,Lotus-Climax
+1962,,0,0,lewis,Jackie Lewis,British,Cooper
+1962,,0,0,love,John Love,Rhodesian,Cooper-Climax
+1962,,0,0,vaccarella,Nino Vaccarella,Italian,Porsche
+1962,,0,0,bianchi,Lucien Bianchi,Belgian,ENB
+1962,,0,0,penske,Roger Penske,American,Lotus-Climax
+1962,,0,0,johnstone,Bruce Johnstone,South African,BRM
+1962,,0,0,siffert,Jo Siffert,Swiss,Lotus-BRM
+1962,,0,0,schroeder,Rob Schroeder,British,Lotus-Climax
+1962,,0,0,pieterse,Ernie Pieterse,South African,Lotus-Climax
+1962,,0,0,burgess,Ian Burgess,British,Cooper-Climax
+1963,1,54,7,clark,Jim Clark,British,Lotus-Climax
+1963,2,29,2,hill,Graham Hill,British,BRM
+1963,3,29,0,ginther,Richie Ginther,American,BRM
+1963,4,22,1,surtees,John Surtees,British,Ferrari
+1963,5,19,0,gurney,Dan Gurney,American,Brabham
+1963,6,17,0,mclaren,Bruce McLaren,New Zealander,Cooper-Climax
+1963,7,14,0,jack_brabham,Jack Brabham,Australian,Brabham
+1963,8,9,0,maggs,Tony Maggs,South African,Cooper-Climax
+1963,9,6,0,ireland,Innes Ireland,British,BRP
+1963,10,6,0,bandini,Lorenzo Bandini,Italian,Ferrari
+1963,11,6,0,bonnier,Jo Bonnier,Swedish,Cooper-Climax
+1963,12,3,0,mitter,Gerhard Mitter,German,Porsche
+1963,13,3,0,hall,Jim Hall,American,Lotus-BRM
+1963,14,2,0,beaufort,Carel Godin de Beaufort,Dutch,Porsche
+1963,15,1,0,siffert,Jo Siffert,Swiss,Lotus-BRM
+1963,16,1,0,trevor_taylor,Trevor Taylor,British,Lotus-Climax
+1963,17,1,0,scarfiotti,Ludovico Scarfiotti,Italian,Ferrari
+1963,,0,0,amon,Chris Amon,New Zealander,Lotus-BRM
+1963,,0,0,sharp,Hap Sharp,American,Lotus-BRM
+1963,,0,0,broeker,Peter Broeker,Canadian,Stebro
+1963,,0,0,trintignant,Maurice Trintignant,French,BRM
+1963,,0,0,hailwood,Mike Hailwood,British,Lola
+1963,,0,0,settember,Tony Settember,American,Scirocco
+1963,,0,0,love,John Love,Rhodesian,Cooper-Climax
+1963,,0,0,collomb,Bernard Collomb,French,Lotus-Climax
+1963,,0,0,phil_hill,Phil Hill,American,Lotus-BRM
+1963,,0,0,gregory,Masten Gregory,American,Lola
+1963,,0,0,solana,Moisés Solana,Mexican,BRM
+1963,,0,0,serrurier,Doug Serrurier,South African,LDS
+1963,,0,0,anderson,Bob Anderson,British,Lola
+1964,1,40,2,surtees,John Surtees,British,Ferrari
+1964,2,39,2,hill,Graham Hill,British,BRM
+1964,3,32,3,clark,Jim Clark,British,Lotus-Climax
+1964,4,23,1,bandini,Lorenzo Bandini,Italian,Ferrari
+1964,5,23,0,ginther,Richie Ginther,American,BRM
+1964,6,19,2,gurney,Dan Gurney,American,Brabham-Climax
+1964,7,13,0,mclaren,Bruce McLaren,New Zealander,Cooper-Climax
+1964,8,11,0,jack_brabham,Jack Brabham,Australian,Brabham-Climax
+1964,9,11,0,arundell,Peter Arundell,British,Lotus-Climax
+1964,10,7,0,siffert,Jo Siffert,Swiss,Brabham-Climax
+1964,11,5,0,anderson,Bob Anderson,British,Brabham-Climax
+1964,12,4,0,spence,Mike Spence,British,Lotus-Climax
+1964,13,4,0,maggs,Tony Maggs,South African,BRM
+1964,14,4,0,ireland,Innes Ireland,British,BRP
+1964,15,3,0,bonnier,Jo Bonnier,Swedish,Brabham-Climax
+1964,16,2,0,amon,Chris Amon,New Zealander,Lotus-Climax
+1964,17,2,0,trintignant,Maurice Trintignant,French,BRM
+1964,18,2,0,hansgen,Walt Hansgen,American,Lotus-Climax
+1964,19,1,0,phil_hill,Phil Hill,American,Cooper-Climax
+1964,20,1,0,trevor_taylor,Trevor Taylor,British,Lotus-BRM
+1964,21,1,0,hailwood,Mike Hailwood,British,Lotus-BRM
+1964,22,1,0,rodriguez,Pedro Rodríguez,Mexican,Ferrari
+1964,,0,0,baghetti,Giancarlo Baghetti,Italian,BRM
+1964,,0,0,mitter,Gerhard Mitter,German,Lotus-Climax
+1964,,0,0,scarfiotti,Ludovico Scarfiotti,Italian,Ferrari
+1964,,0,0,solana,Moisés Solana,Mexican,Lotus-Climax
+1964,,0,0,revson,Peter Revson,American,Lotus-Climax
+1964,,0,0,sharp,Hap Sharp,American,Brabham-BRM
+1964,,0,0,bucknum,Ronnie Bucknum,American,Honda
+1964,,0,0,taylor,John Taylor,British,Cooper-Climax
+1965,1,54,6,clark,Jim Clark,British,Lotus-Climax
+1965,2,40,2,hill,Graham Hill,British,BRM
+1965,3,33,1,stewart,Jackie Stewart,British,BRM
+1965,4,25,0,gurney,Dan Gurney,American,Brabham-Climax
+1965,5,17,0,surtees,John Surtees,British,Ferrari
+1965,6,13,0,bandini,Lorenzo Bandini,Italian,Ferrari
+1965,7,11,1,ginther,Richie Ginther,American,Honda
+1965,8,10,0,spence,Mike Spence,British,Lotus-Climax
+1965,9,10,0,mclaren,Bruce McLaren,New Zealander,Cooper-Climax
+1965,10,9,0,jack_brabham,Jack Brabham,Australian,Brabham-Climax
+1965,11,5,0,hulme,Denny Hulme,New Zealander,Brabham-Climax
+1965,12,5,0,siffert,Jo Siffert,Swiss,Brabham-BRM
+1965,13,4,0,rindt,Jochen Rindt,Austrian,Cooper-Climax
+1965,14,2,0,rodriguez,Pedro Rodríguez,Mexican,Ferrari
+1965,15,2,0,bucknum,Ronnie Bucknum,American,Honda
+1965,16,2,0,attwood,Richard Attwood,British,Lotus-BRM
+1965,,0,0,bonnier,Jo Bonnier,Swedish,Brabham-Climax
+1965,,0,0,gardner,Frank Gardner,Australian,Brabham-BRM
+1965,,0,0,gregory,Masten Gregory,American,BRM
+1965,,0,0,anderson,Bob Anderson,British,Brabham-Climax
+1965,,0,0,ireland,Innes Ireland,British,Lotus-BRM
+1965,,0,0,hawkins,Paul Hawkins,Australian,Lotus-Climax
+1965,,0,0,bondurant,Bob Bondurant,American,Lotus-BRM
+1965,,0,0,klerk,Peter de Klerk,South African,Alfa Romeo
+1965,,0,0,maggs,Tony Maggs,South African,Lotus-BRM
+1965,,0,0,raby,Ian Raby,British,Brabham-Climax
+1965,,0,0,solana,Moisés Solana,Mexican,Lotus-Climax
+1965,,0,0,bianchi,Lucien Bianchi,Belgian,BRM
+1965,,0,0,vaccarella,Nino Vaccarella,Italian,Ferrari
+1965,,0,0,tingle,Sam Tingle,Rhodesian,LDS-Alfa Romeo
+1966,1,42,4,jack_brabham,Jack Brabham,Australian,Brabham-Repco
+1966,2,28,2,surtees,John Surtees,British,Cooper-Maserati
+1966,3,22,0,rindt,Jochen Rindt,Austrian,Cooper-Maserati
+1966,4,18,0,hulme,Denny Hulme,New Zealander,Brabham-Repco
+1966,5,17,0,hill,Graham Hill,British,BRM
+1966,6,16,1,clark,Jim Clark,British,Lotus-BRM
+1966,7,14,1,stewart,Jackie Stewart,British,BRM
+1966,8,12,0,parkes,Mike Parkes,British,Ferrari
+1966,9,12,0,bandini,Lorenzo Bandini,Italian,Ferrari
+1966,10,9,1,scarfiotti,Ludovico Scarfiotti,Italian,Ferrari
+1966,11,5,0,ginther,Richie Ginther,American,Honda
+1966,12,4,0,gurney,Dan Gurney,American,Eagle-Weslake
+1966,13,4,0,spence,Mike Spence,British,Lotus-BRM
+1966,14,3,0,bondurant,Bob Bondurant,American,Eagle-Weslake
+1966,15,3,0,siffert,Jo Siffert,Swiss,Cooper-Maserati
+1966,16,3,0,mclaren,Bruce McLaren,New Zealander,McLaren-Serenissima
+1966,17,1,0,arundell,Peter Arundell,British,Lotus-Climax
+1966,18,1,0,bonnier,Jo Bonnier,Swedish,Brabham-Climax
+1966,19,1,0,anderson,Bob Anderson,British,Brabham-Climax
+1966,20,1,0,taylor,John Taylor,British,Brabham-BRM
+1966,,0,0,irwin,Chris Irwin,British,Brabham-Climax
+1966,,0,0,bucknum,Ronnie Bucknum,American,Honda
+1966,,0,0,amon,Chris Amon,New Zealander,Brabham-BRM
+1966,,0,0,ligier,Guy Ligier,French,Cooper-Maserati
+1966,,0,0,geki,Giacomo Russo,Italian,Lotus-Climax
+1966,,0,0,lawrence,Chris Lawrence,British,Cooper-Ferrari
+1966,,0,0,ireland,Innes Ireland,British,BRM
+1966,,0,0,rodriguez,Pedro Rodríguez,Mexican,Lotus-BRM
+1966,,0,0,baghetti,Giancarlo Baghetti,Italian,Ferrari
+1966,,0,0,vic_wilson,Vic Wilson,British,BRM
+1967,1,51,2,hulme,Denny Hulme,New Zealander,Brabham-Repco
+1967,2,48,2,jack_brabham,Jack Brabham,Australian,Brabham-Repco
+1967,3,41,4,clark,Jim Clark,British,Lotus-Ford
+1967,4,20,1,surtees,John Surtees,British,Honda
+1967,5,20,0,amon,Chris Amon,New Zealander,Ferrari
+1967,6,15,1,rodriguez,Pedro Rodríguez,Mexican,Cooper-Maserati
+1967,7,15,0,hill,Graham Hill,British,Lotus-Ford
+1967,8,13,1,gurney,Dan Gurney,American,Eagle-Weslake
+1967,9,10,0,stewart,Jackie Stewart,British,BRM
+1967,10,9,0,spence,Mike Spence,British,BRM
+1967,11,6,0,love,John Love,Rhodesian,Cooper-Climax
+1967,12,6,0,siffert,Jo Siffert,Swiss,Cooper-Maserati
+1967,13,6,0,rindt,Jochen Rindt,Austrian,Cooper-Maserati
+1967,14,3,0,mclaren,Bruce McLaren,New Zealander,Eagle-Weslake
+1967,15,3,0,bonnier,Jo Bonnier,Swedish,Cooper-Maserati
+1967,16,2,0,irwin,Chris Irwin,British,BRM
+1967,17,2,0,anderson,Bob Anderson,British,Brabham-Climax
+1967,18,2,0,parkes,Mike Parkes,British,Ferrari
+1967,19,1,0,ickx,Jacky Ickx,Belgian,Cooper-Maserati
+1967,20,1,0,scarfiotti,Ludovico Scarfiotti,Italian,Eagle-Weslake
+1967,21,1,0,ligier,Guy Ligier,French,Brabham-Repco
+1967,,0,0,oliver,Jackie Oliver,British,Lotus-Ford
+1967,,0,0,beltoise,Jean-Pierre Beltoise,French,McLaren-Ford
+1967,,0,0,rees,Alan Rees,British,Brabham-Ford
+1967,,0,0,hobbs,David Hobbs,British,Lola
+1967,,0,0,williams,Jonathan Williams,British,Ferrari
+1967,,0,0,attwood,Richard Attwood,British,Cooper-Maserati
+1967,,0,0,fisher,Mike Fisher,American,Lotus-BRM
+1967,,0,0,charlton,Dave Charlton,South African,Brabham-Climax
+1967,,0,0,bandini,Lorenzo Bandini,Italian,Ferrari
+1968,1,48,3,hill,Graham Hill,British,Lotus-Ford
+1968,2,36,3,stewart,Jackie Stewart,British,Matra-Ford
+1968,3,33,2,hulme,Denny Hulme,New Zealander,McLaren
+1968,4,27,1,ickx,Jacky Ickx,Belgian,Ferrari
+1968,5,22,1,mclaren,Bruce McLaren,New Zealander,McLaren
+1968,6,18,0,rodriguez,Pedro Rodríguez,Mexican,BRM
+1968,7,12,1,siffert,Jo Siffert,Swiss,Lotus-Ford
+1968,8,12,0,surtees,John Surtees,British,Honda
+1968,9,11,0,beltoise,Jean-Pierre Beltoise,French,Matra
+1968,10,10,0,amon,Chris Amon,New Zealander,Ferrari
+1968,11,9,1,clark,Jim Clark,British,Lotus-Ford
+1968,12,8,0,rindt,Jochen Rindt,Austrian,Brabham-Repco
+1968,13,6,0,attwood,Richard Attwood,British,BRM
+1968,14,6,0,gavin,Johnny Servoz-Gavin,French,Cooper-BRM
+1968,15,6,0,oliver,Jackie Oliver,British,Lotus-Ford
+1968,16,6,0,scarfiotti,Ludovico Scarfiotti,Italian,Cooper-BRM
+1968,17,5,0,bianchi,Lucien Bianchi,Belgian,Cooper-BRM
+1968,18,5,0,elford,Vic Elford,British,Cooper-BRM
+1968,19,4,0,redman,Brian Redman,British,Cooper-BRM
+1968,20,4,0,courage,Piers Courage,British,BRM
+1968,21,3,0,gurney,Dan Gurney,American,McLaren-Ford
+1968,22,3,0,bonnier,Jo Bonnier,Swedish,Honda
+1968,23,2,0,jack_brabham,Jack Brabham,Australian,Brabham-Repco
+1968,24,2,0,moser,Silvio Moser,Swiss,Brabham-Repco
+1968,,0,0,pescarolo,Henri Pescarolo,French,Matra
+1968,,0,0,love,John Love,Rhodesian,Brabham-Repco
+1968,,0,0,hahne,Hubert Hahne,German,Lola
+1968,,0,0,ahrens,Kurt Ahrens,German,Brabham-Repco
+1968,,0,0,pretorius,Jackie Pretorius,South African,Brabham-Climax
+1968,,0,0,hobbs,David Hobbs,British,Honda
+1969,1,63,6,stewart,Jackie Stewart,British,Matra-Ford
+1969,2,37,2,ickx,Jacky Ickx,Belgian,Brabham-Ford
+1969,3,26,0,mclaren,Bruce McLaren,New Zealander,McLaren-Ford
+1969,4,22,1,rindt,Jochen Rindt,Austrian,Lotus-Ford
+1969,5,21,0,beltoise,Jean-Pierre Beltoise,French,McLaren-Ford
+1969,6,20,1,hulme,Denny Hulme,New Zealander,McLaren-Ford
+1969,7,19,1,hill,Graham Hill,British,Lotus-Ford
+1969,8,16,0,courage,Piers Courage,British,Brabham-Ford
+1969,9,15,0,siffert,Jo Siffert,Swiss,Lotus-Ford
+1969,10,14,0,jack_brabham,Jack Brabham,Australian,Brabham-Ford
+1969,11,6,0,surtees,John Surtees,British,BRM
+1969,12,4,0,amon,Chris Amon,New Zealander,Ferrari
+1969,13,3,0,attwood,Richard Attwood,British,Lotus-Ford
+1969,14,3,0,elford,Vic Elford,British,McLaren-Ford
+1969,15,3,0,rodriguez,Pedro Rodríguez,Mexican,Ferrari
+1969,16,1,0,moser,Silvio Moser,Swiss,Brabham-Ford
+1969,17,1,0,oliver,Jackie Oliver,British,BRM-Ford
+1969,18,1,0,gavin,Johnny Servoz-Gavin,French,Matra-Ford
+1969,,0,0,lovely,Pete Lovely,American,Lotus-Ford
+1969,,0,0,tingle,Sam Tingle,Rhodesian,Brabham-Repco
+1969,,0,0,miles,John Miles,British,Lotus-Ford
+1969,,0,0,brack,Bill Brack,Canadian,BRM
+1969,,0,0,klerk,Peter de Klerk,South African,Brabham-Repco
+1969,,0,0,eaton,George Eaton,Canadian,BRM
+1969,,0,0,bonnier,Jo Bonnier,Swedish,Lotus-Ford
+1969,,0,0,mario_andretti,Mario Andretti,American,Lotus-Ford
+1969,,0,0,pease,Al Pease,Canadian,Eagle-Climax
+1969,,0,0,love,John Love,Rhodesian,Lotus-Ford
+1969,,0,0,bell,Derek Bell,British,McLaren-Ford
+1969,,0,0,cordts,John Cordts,Canadian,Brabham-Climax
+1970,1,45,5,rindt,Jochen Rindt,Austrian,Team Lotus
+1970,2,40,3,ickx,Jacky Ickx,Belgian,Ferrari
+1970,3,33,1,regazzoni,Clay Regazzoni,Swiss,Ferrari
+1970,4,27,0,hulme,Denny Hulme,New Zealander,McLaren-Ford
+1970,5,25,1,stewart,Jackie Stewart,British,Tyrrell
+1970,6,25,1,jack_brabham,Jack Brabham,Australian,Brabham
+1970,7,23,1,rodriguez,Pedro Rodríguez,Mexican,BRM
+1970,8,23,0,amon,Chris Amon,New Zealander,March
+1970,9,16,0,beltoise,Jean-Pierre Beltoise,French,Matra
+1970,10,12,1,emerson_fittipaldi,Emerson Fittipaldi,Brazilian,Team Lotus
+1970,11,10,0,stommelen,Rolf Stommelen,German,Brabham
+1970,12,8,0,pescarolo,Henri Pescarolo,French,Matra
+1970,13,7,0,hill,Graham Hill,British,Team Lotus
+1970,14,6,0,mclaren,Bruce McLaren,New Zealander,McLaren-Ford
+1970,15,4,0,wisell,Reine Wisell,Swedish,Team Lotus
+1970,16,4,0,mario_andretti,Mario Andretti,American,March
+1970,17,3,0,giunti,Ignazio Giunti,Italian,Ferrari
+1970,18,3,0,surtees,John Surtees,British,Surtees
+1970,19,2,0,miles,John Miles,British,Team Lotus
+1970,20,2,0,oliver,Jackie Oliver,British,BRM
+1970,21,2,0,gavin,Johnny Servoz-Gavin,French,March
+1970,22,1,0,cevert,François Cevert,French,March
+1970,23,1,0,gethin,Peter Gethin,British,McLaren-Ford
+1970,24,1,0,gurney,Dan Gurney,American,McLaren-Ford
+1970,25,1,0,bell,Derek Bell,British,Surtees
+1970,,0,0,siffert,Jo Siffert,Swiss,March
+1970,,0,0,peterson,Ronnie Peterson,Swedish,March
+1970,,0,0,adamich,Andrea de Adamich,Italian,McLaren-Alfa Romeo
+1970,,0,0,love,John Love,Rhodesian,Team Lotus
+1970,,0,0,eaton,George Eaton,Canadian,BRM
+1971,1,62,6,stewart,Jackie Stewart,British,Tyrrell
+1971,2,33,0,peterson,Ronnie Peterson,Swedish,March-Alfa Romeo
+1971,3,26,1,cevert,François Cevert,French,Tyrrell
+1971,4,19,1,ickx,Jacky Ickx,Belgian,Ferrari
+1971,5,19,1,siffert,Jo Siffert,Swiss,BRM
+1971,6,16,0,emerson_fittipaldi,Emerson Fittipaldi,Brazilian,Lotus-Pratt &amp; Whitney
+1971,7,13,0,regazzoni,Clay Regazzoni,Swiss,Ferrari
+1971,8,12,1,mario_andretti,Mario Andretti,American,Ferrari
+1971,9,9,1,gethin,Peter Gethin,British,BRM
+1971,10,9,0,rodriguez,Pedro Rodríguez,Mexican,BRM
+1971,11,9,0,amon,Chris Amon,New Zealander,Matra
+1971,12,9,0,wisell,Reine Wisell,Swedish,Lotus-Pratt &amp; Whitney
+1971,13,9,0,hulme,Denny Hulme,New Zealander,McLaren
+1971,14,5,0,schenken,Tim Schenken,Australian,Brabham
+1971,15,5,0,ganley,Howden Ganley,New Zealander,BRM
+1971,16,4,0,donohue,Mark Donohue,American,McLaren
+1971,17,4,0,pescarolo,Henri Pescarolo,French,March-Ford
+1971,18,3,0,hailwood,Mike Hailwood,British,Surtees
+1971,19,3,0,surtees,John Surtees,British,Surtees
+1971,20,3,0,stommelen,Rolf Stommelen,German,Surtees
+1971,21,2,0,hill,Graham Hill,British,Brabham
+1971,22,1,0,beltoise,Jean-Pierre Beltoise,French,Matra
+1971,,0,0,oliver,Jackie Oliver,British,McLaren
+1971,,0,0,redman,Brian Redman,British,Surtees
+1971,,0,0,lennep,Gijs van Lennep,Dutch,Surtees
+1971,,0,0,bonnier,Jo Bonnier,Swedish,McLaren
+1971,,0,0,hobbs,David Hobbs,British,McLaren
+1971,,0,0,galli,Nanni Galli,Italian,March-Alfa Romeo
+1971,,0,0,marko,Helmut Marko,Austrian,BRM
+1971,,0,0,adamich,Andrea de Adamich,Italian,March-Alfa Romeo
+1972,1,61,5,emerson_fittipaldi,Emerson Fittipaldi,Brazilian,Team Lotus
+1972,2,45,4,stewart,Jackie Stewart,British,Tyrrell
+1972,3,39,1,hulme,Denny Hulme,New Zealander,McLaren
+1972,4,27,1,ickx,Jacky Ickx,Belgian,Ferrari
+1972,5,23,0,revson,Peter Revson,American,McLaren
+1972,6,15,0,cevert,François Cevert,French,Tyrrell
+1972,7,15,0,regazzoni,Clay Regazzoni,Swiss,Ferrari
+1972,8,13,0,hailwood,Mike Hailwood,British,Surtees
+1972,9,12,0,peterson,Ronnie Peterson,Swedish,March
+1972,10,12,0,amon,Chris Amon,New Zealander,Matra
+1972,11,9,1,beltoise,Jean-Pierre Beltoise,French,BRM
+1972,12,4,0,mario_andretti,Mario Andretti,American,Ferrari
+1972,13,4,0,ganley,Howden Ganley,New Zealander,BRM
+1972,14,4,0,redman,Brian Redman,British,BRM
+1972,15,4,0,hill,Graham Hill,British,Brabham
+1972,16,3,0,reutemann,Carlos Reutemann,Argentine,Brabham
+1972,17,3,0,adamich,Andrea de Adamich,Italian,Surtees
+1972,18,3,0,pace,Carlos Pace,Brazilian,March
+1972,19,2,0,schenken,Tim Schenken,Australian,Surtees
+1972,20,1,0,merzario,Arturo Merzario,Italian,Ferrari
+1972,21,1,0,gethin,Peter Gethin,British,BRM
+1972,,0,0,wilson_fittipaldi,Wilson Fittipaldi,Brazilian,Brabham
+1972,,0,0,lauda,Niki Lauda,Austrian,March
+1972,,0,0,depailler,Patrick Depailler,French,Tyrrell
+1972,,0,0,marko,Helmut Marko,Austrian,BRM
+1972,,0,0,beuttler,Mike Beuttler,British,March
+1972,,0,0,pescarolo,Henri Pescarolo,French,Politoys
+1972,,0,0,walker,David Walker,Australian,Team Lotus
+1972,,0,0,scheckter,Jody Scheckter,South African,McLaren
+1972,,0,0,stommelen,Rolf Stommelen,German,March
+1973,1,71,5,stewart,Jackie Stewart,British,Tyrrell
+1973,2,55,3,emerson_fittipaldi,Emerson Fittipaldi,Brazilian,Team Lotus
+1973,3,52,4,peterson,Ronnie Peterson,Swedish,Team Lotus
+1973,4,47,0,cevert,François Cevert,French,Tyrrell
+1973,5,38,2,revson,Peter Revson,American,McLaren
+1973,6,26,1,hulme,Denny Hulme,New Zealander,McLaren
+1973,7,16,0,reutemann,Carlos Reutemann,Argentine,Brabham
+1973,8,14,0,hunt,James Hunt,British,March
+1973,9,12,0,ickx,Jacky Ickx,Belgian,Iso Marlboro
+1973,10,9,0,beltoise,Jean-Pierre Beltoise,French,BRM
+1973,11,7,0,pace,Carlos Pace,Brazilian,Surtees
+1973,12,6,0,merzario,Arturo Merzario,Italian,Ferrari
+1973,13,5,0,follmer,George Follmer,American,Shadow
+1973,14,4,0,oliver,Jackie Oliver,British,Shadow
+1973,15,3,0,adamich,Andrea de Adamich,Italian,Brabham
+1973,16,3,0,wilson_fittipaldi,Wilson Fittipaldi,Brazilian,Brabham
+1973,17,2,0,lauda,Niki Lauda,Austrian,BRM
+1973,18,2,0,regazzoni,Clay Regazzoni,Swiss,BRM
+1973,19,1,0,ganley,Howden Ganley,New Zealander,Iso Marlboro
+1973,20,1,0,lennep,Gijs van Lennep,Dutch,Iso Marlboro
+1973,21,1,0,amon,Chris Amon,New Zealander,Tyrrell
+1973,,0,0,hailwood,Mike Hailwood,British,Surtees
+1973,,0,0,beuttler,Mike Beuttler,British,March
+1973,,0,0,mass,Jochen Mass,German,Surtees
+1973,,0,0,pescarolo,Henri Pescarolo,French,Iso Marlboro
+1973,,0,0,hill,Graham Hill,British,Shadow
+1973,,0,0,galli,Nanni Galli,Italian,Iso Marlboro
+1973,,0,0,purley,David Purley,British,March
+1973,,0,0,scheckter,Jody Scheckter,South African,McLaren
+1973,,0,0,stommelen,Rolf Stommelen,German,Brabham
+1974,1,55,3,emerson_fittipaldi,Emerson Fittipaldi,Brazilian,McLaren
+1974,2,52,1,regazzoni,Clay Regazzoni,Swiss,Ferrari
+1974,3,45,2,scheckter,Jody Scheckter,South African,Tyrrell
+1974,4,38,2,lauda,Niki Lauda,Austrian,Ferrari
+1974,5,35,3,peterson,Ronnie Peterson,Swedish,Team Lotus
+1974,6,32,3,reutemann,Carlos Reutemann,Argentine,Brabham
+1974,7,20,1,hulme,Denny Hulme,New Zealander,McLaren
+1974,8,15,0,hunt,James Hunt,British,Hesketh
+1974,9,14,0,depailler,Patrick Depailler,French,Tyrrell
+1974,10,12,0,ickx,Jacky Ickx,Belgian,Team Lotus
+1974,11,12,0,hailwood,Mike Hailwood,British,McLaren
+1974,12,11,0,pace,Carlos Pace,Brazilian,Brabham
+1974,13,10,0,beltoise,Jean-Pierre Beltoise,French,BRM
+1974,14,6,0,jarier,Jean-Pierre Jarier,French,Shadow
+1974,15,6,0,watson,John Watson,British,Brabham
+1974,16,5,0,stuck,Hans-Joachim Stuck,German,March
+1974,17,4,0,merzario,Arturo Merzario,Italian,Iso Marlboro
+1974,18,1,0,hill,Graham Hill,British,Lola
+1974,19,1,0,pryce,Tom Pryce,British,Shadow
+1974,20,1,0,brambilla,Vittorio Brambilla,Italian,March
+1974,,0,0,edwards,Guy Edwards,British,Lola
+1974,,0,0,hobbs,David Hobbs,British,McLaren
+1974,,0,0,mass,Jochen Mass,German,McLaren
+1974,,0,0,redman,Brian Redman,British,Shadow
+1974,,0,0,mario_andretti,Mario Andretti,American,Parnelli
+1974,,0,0,ganley,Howden Ganley,New Zealander,Maki
+1974,,0,0,belso,Tom Belsø,Danish,Iso Marlboro
+1974,,0,0,opel,Rikky von Opel,Liechtensteiner,Brabham
+1974,,0,0,pescarolo,Henri Pescarolo,French,BRM
+1974,,0,0,amon,Chris Amon,New Zealander,BRM
+1975,1,64.5,5,lauda,Niki Lauda,Austrian,Ferrari
+1975,2,45,2,emerson_fittipaldi,Emerson Fittipaldi,Brazilian,McLaren
+1975,3,37,1,reutemann,Carlos Reutemann,Argentine,Brabham
+1975,4,33,1,hunt,James Hunt,British,Hesketh
+1975,5,25,1,regazzoni,Clay Regazzoni,Swiss,Ferrari
+1975,6,24,1,pace,Carlos Pace,Brazilian,Brabham
+1975,7,20,1,scheckter,Jody Scheckter,South African,Tyrrell
+1975,8,20,1,mass,Jochen Mass,German,McLaren
+1975,9,12,0,depailler,Patrick Depailler,French,Tyrrell
+1975,10,8,0,pryce,Tom Pryce,British,Shadow-Ford
+1975,11,6.5,1,brambilla,Vittorio Brambilla,Italian,March
+1975,12,6,0,laffite,Jacques Laffite,French,Williams
+1975,13,6,0,peterson,Ronnie Peterson,Swedish,Team Lotus
+1975,14,5,0,mario_andretti,Mario Andretti,American,Parnelli
+1975,15,4,0,donohue,Mark Donohue,American,March
+1975,16,3,0,ickx,Jacky Ickx,Belgian,Team Lotus
+1975,17,2,0,jones,Alan Jones,Australian,Embassy Hill
+1975,18,1.5,0,jarier,Jean-Pierre Jarier,French,Shadow-Matra
+1975,19,1,0,brise,Tony Brise,British,Embassy Hill
+1975,20,1,0,lennep,Gijs van Lennep,Dutch,Ensign
+1975,21,0.5,0,lombardi,Lella Lombardi,Italian,Williams
+1975,,0,0,stommelen,Rolf Stommelen,German,Embassy Hill
+1975,,0,0,watson,John Watson,British,Penske
+1975,,0,0,ertl,Harald Ertl,Austrian,Hesketh
+1975,,0,0,stuck,Hans-Joachim Stuck,German,March
+1975,,0,0,evans,Bob Evans,British,BRM
+1975,,0,0,wilson_fittipaldi,Wilson Fittipaldi,Brazilian,Fittipaldi
+1975,,0,0,hill,Graham Hill,British,Embassy Hill
+1975,,0,0,lunger,Brett Lunger,American,Hesketh
+1975,,0,0,palm,Torsten Palm,Swedish,Hesketh
+1976,1,66,6,hunt,James Hunt,British,McLaren
+1976,2,64,5,lauda,Niki Lauda,Austrian,Ferrari
+1976,3,48,1,scheckter,Jody Scheckter,South African,Tyrrell
+1976,4,39,0,depailler,Patrick Depailler,French,Tyrrell
+1976,5,31,1,regazzoni,Clay Regazzoni,Swiss,Ferrari
+1976,6,22,1,mario_andretti,Mario Andretti,American,Parnelli
+1976,7,20,1,watson,John Watson,British,Penske
+1976,8,20,0,laffite,Jacques Laffite,French,Ligier
+1976,9,19,0,mass,Jochen Mass,German,McLaren
+1976,10,11,0,nilsson,Gunnar Nilsson,Swedish,Team Lotus
+1976,11,10,1,peterson,Ronnie Peterson,Swedish,March
+1976,12,10,0,pryce,Tom Pryce,British,Shadow
+1976,13,8,0,stuck,Hans-Joachim Stuck,German,March
+1976,14,7,0,pace,Carlos Pace,Brazilian,Brabham-Alfa Romeo
+1976,15,7,0,jones,Alan Jones,Australian,Surtees
+1976,16,3,0,reutemann,Carlos Reutemann,Argentine,Ferrari
+1976,17,3,0,emerson_fittipaldi,Emerson Fittipaldi,Brazilian,Fittipaldi
+1976,18,2,0,amon,Chris Amon,New Zealander,Wolf
+1976,19,1,0,brambilla,Vittorio Brambilla,Italian,March
+1976,20,1,0,stommelen,Rolf Stommelen,German,Hesketh
+1976,,0,0,ertl,Harald Ertl,Austrian,Hesketh
+1976,,0,0,jarier,Jean-Pierre Jarier,French,Shadow
+1976,,0,0,ickx,Jacky Ickx,Belgian,Ensign
+1976,,0,0,perkins,Larry Perkins,Australian,Brabham-Alfa Romeo
+1976,,0,0,pescarolo,Henri Pescarolo,French,Surtees
+1976,,0,0,merzario,Arturo Merzario,Italian,Wolf
+1976,,0,0,zorzi,Renzo Zorzi,Italian,Williams
+1976,,0,0,takahara,Noritake Takahara,Japanese,Surtees
+1976,,0,0,leclere,Michel Leclère,French,Wolf
+1976,,0,0,lunger,Brett Lunger,American,Surtees
+1977,1,70,3,lauda,Niki Lauda,Austrian,Ferrari
+1977,2,55,3,scheckter,Jody Scheckter,South African,Wolf
+1977,3,47,4,mario_andretti,Mario Andretti,American,Team Lotus
+1977,4,41,1,reutemann,Carlos Reutemann,Argentine,Ferrari
+1977,5,40,3,hunt,James Hunt,British,McLaren
+1977,6,25,0,mass,Jochen Mass,German,McLaren
+1977,7,22,1,jones,Alan Jones,Australian,Shadow
+1977,8,20,1,nilsson,Gunnar Nilsson,Swedish,Team Lotus
+1977,9,20,0,depailler,Patrick Depailler,French,Tyrrell
+1977,10,18,1,laffite,Jacques Laffite,French,Ligier
+1977,11,12,0,stuck,Hans-Joachim Stuck,German,Brabham
+1977,12,11,0,emerson_fittipaldi,Emerson Fittipaldi,Brazilian,Fittipaldi
+1977,13,9,0,watson,John Watson,British,Brabham
+1977,14,7,0,peterson,Ronnie Peterson,Swedish,Tyrrell
+1977,15,6,0,pace,Carlos Pace,Brazilian,Brabham
+1977,16,6,0,brambilla,Vittorio Brambilla,Italian,Surtees
+1977,17,5,0,regazzoni,Clay Regazzoni,Swiss,Ensign
+1977,18,5,0,tambay,Patrick Tambay,French,Ensign
+1977,19,1,0,jarier,Jean-Pierre Jarier,French,Ligier
+1977,20,1,0,patrese,Riccardo Patrese,Italian,Shadow
+1977,21,1,0,zorzi,Renzo Zorzi,Italian,Shadow
+1977,,0,0,keegan,Rupert Keegan,British,Hesketh
+1977,,0,0,neve,Patrick Nève,Belgian,March
+1977,,0,0,schuppan,Vern Schuppan,Australian,Surtees
+1977,,0,0,hoffmann,Ingo Hoffmann,Brazilian,Fittipaldi
+1977,,0,0,ongais,Danny Ongais,American,Penske
+1977,,0,0,ribeiro,Alex Ribeiro,Brazilian,March
+1977,,0,0,binder,Hans Binder,Austrian,Penske
+1977,,0,0,lunger,Brett Lunger,American,McLaren
+1977,,0,0,ertl,Harald Ertl,Austrian,Hesketh
+1978,1,64,6,mario_andretti,Mario Andretti,American,Team Lotus
+1978,2,51,2,peterson,Ronnie Peterson,Swedish,Team Lotus
+1978,3,48,4,reutemann,Carlos Reutemann,Argentine,Ferrari
+1978,4,44,2,lauda,Niki Lauda,Austrian,Brabham
+1978,5,34,1,depailler,Patrick Depailler,French,Tyrrell
+1978,6,25,0,watson,John Watson,British,Brabham
+1978,7,24,0,scheckter,Jody Scheckter,South African,Wolf
+1978,8,19,0,laffite,Jacques Laffite,French,Ligier
+1978,9,17,1,gilles_villeneuve,Gilles Villeneuve,Canadian,Ferrari
+1978,10,17,0,emerson_fittipaldi,Emerson Fittipaldi,Brazilian,Fittipaldi
+1978,11,11,0,jones,Alan Jones,Australian,Williams
+1978,12,11,0,patrese,Riccardo Patrese,Italian,Arrows
+1978,13,8,0,hunt,James Hunt,British,McLaren
+1978,14,8,0,tambay,Patrick Tambay,French,McLaren
+1978,15,7,0,pironi,Didier Pironi,French,Tyrrell
+1978,16,4,0,regazzoni,Clay Regazzoni,Swiss,Shadow
+1978,17,3,0,jabouille,Jean-Pierre Jabouille,French,Renault
+1978,18,2,0,stuck,Hans-Joachim Stuck,German,Shadow
+1978,19,1,0,brambilla,Vittorio Brambilla,Italian,Surtees
+1978,20,1,0,daly,Derek Daly,Irish,Ensign
+1978,21,1,0,rebaque,Hector Rebaque,Mexican,Team Lotus
+1978,,0,0,lunger,Brett Lunger,American,Ensign
+1978,,0,0,giacomelli,Bruno Giacomelli,Italian,McLaren
+1978,,0,0,mass,Jochen Mass,German,ATS
+1978,,0,0,jarier,Jean-Pierre Jarier,French,Team Lotus
+1978,,0,0,arnoux,René Arnoux,French,Surtees
+1978,,0,0,stommelen,Rolf Stommelen,German,Arrows
+1978,,0,0,piquet,Nelson Piquet,Brazilian,Brabham
+1978,,0,0,keke_rosberg,Keke Rosberg,Finnish,Wolf
+1978,,0,0,keegan,Rupert Keegan,British,Surtees
+1979,1,51,3,scheckter,Jody Scheckter,South African,Ferrari
+1979,2,47,3,gilles_villeneuve,Gilles Villeneuve,Canadian,Ferrari
+1979,3,40,4,jones,Alan Jones,Australian,Williams
+1979,4,36,2,laffite,Jacques Laffite,French,Ligier
+1979,5,29,1,regazzoni,Clay Regazzoni,Swiss,Williams
+1979,6,20,1,depailler,Patrick Depailler,French,Ligier
+1979,7,20,0,reutemann,Carlos Reutemann,Argentine,Team Lotus
+1979,8,17,0,arnoux,René Arnoux,French,Renault
+1979,9,15,0,watson,John Watson,British,McLaren
+1979,10,14,0,pironi,Didier Pironi,French,Tyrrell
+1979,11,14,0,jarier,Jean-Pierre Jarier,French,Tyrrell
+1979,12,14,0,mario_andretti,Mario Andretti,American,Team Lotus
+1979,13,9,1,jabouille,Jean-Pierre Jabouille,French,Renault
+1979,14,4,0,lauda,Niki Lauda,Austrian,Brabham-Ford
+1979,15,3,0,angelis,Elio de Angelis,Italian,Shadow
+1979,16,3,0,piquet,Nelson Piquet,Brazilian,Brabham-Ford
+1979,17,3,0,ickx,Jacky Ickx,Belgian,Ligier
+1979,18,3,0,mass,Jochen Mass,German,Arrows
+1979,19,2,0,stuck,Hans-Joachim Stuck,German,ATS
+1979,20,2,0,patrese,Riccardo Patrese,Italian,Arrows
+1979,21,1,0,emerson_fittipaldi,Emerson Fittipaldi,Brazilian,Fittipaldi
+1979,,0,0,rebaque,Hector Rebaque,Mexican,Rebaque
+1979,,0,0,tambay,Patrick Tambay,French,McLaren
+1979,,0,0,zunino,Ricardo Zunino,Argentine,Brabham-Ford
+1979,,0,0,lees,Geoff Lees,British,Tyrrell
+1979,,0,0,daly,Derek Daly,Irish,Tyrrell
+1979,,0,0,hunt,James Hunt,British,Wolf
+1979,,0,0,lammers,Jan Lammers,Dutch,Shadow
+1979,,0,0,keke_rosberg,Keke Rosberg,Finnish,Wolf
+1979,,0,0,brambilla,Vittorio Brambilla,Italian,Alfa Romeo
+1980,1,67,5,jones,Alan Jones,Australian,Williams
+1980,2,54,3,piquet,Nelson Piquet,Brazilian,Brabham
+1980,3,42,1,reutemann,Carlos Reutemann,Argentine,Williams
+1980,4,34,1,laffite,Jacques Laffite,French,Ligier
+1980,5,32,1,pironi,Didier Pironi,French,Ligier
+1980,6,29,2,arnoux,René Arnoux,French,Renault
+1980,7,13,0,angelis,Elio de Angelis,Italian,Team Lotus
+1980,8,9,1,jabouille,Jean-Pierre Jabouille,French,Renault
+1980,9,7,0,patrese,Riccardo Patrese,Italian,Arrows
+1980,10,6,0,keke_rosberg,Keke Rosberg,Finnish,Fittipaldi
+1980,11,6,0,watson,John Watson,British,McLaren
+1980,12,6,0,daly,Derek Daly,Irish,Tyrrell
+1980,13,6,0,jarier,Jean-Pierre Jarier,French,Tyrrell
+1980,14,6,0,gilles_villeneuve,Gilles Villeneuve,Canadian,Ferrari
+1980,15,5,0,emerson_fittipaldi,Emerson Fittipaldi,Brazilian,Fittipaldi
+1980,16,5,0,prost,Alain Prost,French,McLaren
+1980,17,4,0,mass,Jochen Mass,German,Arrows
+1980,18,4,0,giacomelli,Bruno Giacomelli,Italian,Alfa Romeo
+1980,19,2,0,scheckter,Jody Scheckter,South African,Ferrari
+1980,20,1,0,mario_andretti,Mario Andretti,American,Team Lotus
+1980,21,1,0,rebaque,Hector Rebaque,Mexican,Brabham
+1980,,0,0,surer,Marc Surer,Swiss,ATS
+1980,,0,0,zunino,Ricardo Zunino,Argentine,Brabham
+1980,,0,0,keegan,Rupert Keegan,British,Williams
+1980,,0,0,regazzoni,Clay Regazzoni,Swiss,Ensign
+1980,,0,0,lammers,Jan Lammers,Dutch,Ensign
+1980,,0,0,cheever,Eddie Cheever,American,Osella
+1980,,0,0,lees,Geoff Lees,British,Williams
+1980,,0,0,depailler,Patrick Depailler,French,Alfa Romeo
+1980,,0,0,mansell,Nigel Mansell,British,Team Lotus
+1981,1,50,3,piquet,Nelson Piquet,Brazilian,Brabham
+1981,2,49,2,reutemann,Carlos Reutemann,Argentine,Williams
+1981,3,46,2,jones,Alan Jones,Australian,Williams
+1981,4,44,2,laffite,Jacques Laffite,French,Ligier
+1981,5,43,3,prost,Alain Prost,French,Renault
+1981,6,27,1,watson,John Watson,British,McLaren
+1981,7,25,2,gilles_villeneuve,Gilles Villeneuve,Canadian,Ferrari
+1981,8,14,0,angelis,Elio de Angelis,Italian,Team Lotus
+1981,9,11,0,arnoux,René Arnoux,French,Renault
+1981,10,11,0,rebaque,Hector Rebaque,Mexican,Brabham
+1981,11,10,0,patrese,Riccardo Patrese,Italian,Arrows
+1981,12,10,0,cheever,Eddie Cheever,American,Tyrrell
+1981,13,9,0,pironi,Didier Pironi,French,Ferrari
+1981,14,8,0,mansell,Nigel Mansell,British,Team Lotus
+1981,15,7,0,giacomelli,Bruno Giacomelli,Italian,Alfa Romeo
+1981,16,4,0,surer,Marc Surer,Swiss,Theodore
+1981,17,3,0,mario_andretti,Mario Andretti,American,Alfa Romeo
+1981,18,1,0,cesaris,Andrea de Cesaris,Italian,McLaren
+1981,19,1,0,tambay,Patrick Tambay,French,Ligier
+1981,20,1,0,borgudd,Slim Borgudd,Swedish,ATS
+1981,21,1,0,salazar,Eliseo Salazar,Chilean,Ensign
+1981,,0,0,jarier,Jean-Pierre Jarier,French,Osella
+1981,,0,0,daly,Derek Daly,Irish,March
+1981,,0,0,stohr,Siegfried Stohr,Italian,Arrows
+1981,,0,0,serra,Chico Serra,Brazilian,Fittipaldi
+1981,,0,0,keke_rosberg,Keke Rosberg,Finnish,Fittipaldi
+1981,,0,0,alboreto,Michele Alboreto,Italian,Tyrrell
+1981,,0,0,henton,Brian Henton,British,Toleman
+1981,,0,0,lammers,Jan Lammers,Dutch,ATS
+1981,,0,0,zunino,Ricardo Zunino,Argentine,Tyrrell
+1982,1,44,1,keke_rosberg,Keke Rosberg,Finnish,Williams
+1982,2,39,2,pironi,Didier Pironi,French,Ferrari
+1982,3,39,2,watson,John Watson,British,McLaren
+1982,4,34,2,prost,Alain Prost,French,Renault
+1982,5,30,2,lauda,Niki Lauda,Austrian,McLaren
+1982,6,28,2,arnoux,René Arnoux,French,Renault
+1982,7,25,1,tambay,Patrick Tambay,French,Ferrari
+1982,8,25,1,alboreto,Michele Alboreto,Italian,Tyrrell
+1982,9,23,1,angelis,Elio de Angelis,Italian,Team Lotus
+1982,10,21,1,patrese,Riccardo Patrese,Italian,Brabham
+1982,11,20,1,piquet,Nelson Piquet,Brazilian,Brabham
+1982,12,15,0,cheever,Eddie Cheever,American,Ligier
+1982,13,8,0,daly,Derek Daly,Irish,Williams
+1982,14,7,0,mansell,Nigel Mansell,British,Team Lotus
+1982,15,6,0,gilles_villeneuve,Gilles Villeneuve,Canadian,Ferrari
+1982,16,6,0,reutemann,Carlos Reutemann,Argentine,Williams
+1982,17,5,0,cesaris,Andrea de Cesaris,Italian,Alfa Romeo
+1982,18,5,0,laffite,Jacques Laffite,French,Ligier
+1982,19,4,0,mario_andretti,Mario Andretti,American,Ferrari
+1982,20,3,0,jarier,Jean-Pierre Jarier,French,Osella
+1982,21,3,0,surer,Marc Surer,Swiss,Arrows
+1982,22,2,0,giacomelli,Bruno Giacomelli,Italian,Alfa Romeo
+1982,23,2,0,salazar,Eliseo Salazar,Chilean,ATS
+1982,24,2,0,manfred_winkelhock,Manfred Winkelhock,German,ATS
+1982,25,2,0,baldi,Mauro Baldi,Italian,Arrows
+1982,26,1,0,serra,Chico Serra,Brazilian,Fittipaldi
+1982,,0,0,henton,Brian Henton,British,Tyrrell
+1982,,0,0,mass,Jochen Mass,German,March
+1982,,0,0,borgudd,Slim Borgudd,Swedish,Tyrrell
+1982,,0,0,boesel,Raul Boesel,Brazilian,March
+1983,1,59,3,piquet,Nelson Piquet,Brazilian,Brabham
+1983,2,57,4,prost,Alain Prost,French,Renault
+1983,3,49,3,arnoux,René Arnoux,French,Ferrari
+1983,4,40,1,tambay,Patrick Tambay,French,Ferrari
+1983,5,27,1,keke_rosberg,Keke Rosberg,Finnish,Williams
+1983,6,22,1,watson,John Watson,British,McLaren
+1983,7,22,0,cheever,Eddie Cheever,American,Renault
+1983,8,15,0,cesaris,Andrea de Cesaris,Italian,Alfa Romeo
+1983,9,13,1,patrese,Riccardo Patrese,Italian,Brabham
+1983,10,12,0,lauda,Niki Lauda,Austrian,McLaren
+1983,11,11,0,laffite,Jacques Laffite,French,Williams
+1983,12,10,1,alboreto,Michele Alboreto,Italian,Tyrrell
+1983,13,10,0,mansell,Nigel Mansell,British,Team Lotus
+1983,14,9,0,warwick,Derek Warwick,British,Toleman
+1983,15,4,0,surer,Marc Surer,Swiss,Arrows
+1983,16,3,0,baldi,Mauro Baldi,Italian,Alfa Romeo
+1983,17,2,0,sullivan,Danny Sullivan,American,Tyrrell
+1983,18,2,0,angelis,Elio de Angelis,Italian,Team Lotus
+1983,19,1,0,giacomelli,Bruno Giacomelli,Italian,Toleman
+1983,20,1,0,cecotto,Johnny Cecotto,Venezuelan,Theodore
+1983,,0,0,boutsen,Thierry Boutsen,Belgian,Arrows
+1983,,0,0,serra,Chico Serra,Brazilian,Arrows
+1983,,0,0,jarier,Jean-Pierre Jarier,French,Ligier
+1983,,0,0,boesel,Raul Boesel,Brazilian,Ligier
+1983,,0,0,johansson,Stefan Johansson,Swedish,Spirit
+1983,,0,0,manfred_winkelhock,Manfred Winkelhock,German,ATS
+1983,,0,0,corrado_fabi,Corrado Fabi,Italian,Osella
+1983,,0,0,ghinzani,Piercarlo Ghinzani,Italian,Osella
+1983,,0,0,guerrero,Roberto Guerrero,Colombian,Theodore
+1983,,0,0,acheson,Kenny Acheson,British,RAM
+1984,1,72,5,lauda,Niki Lauda,Austrian,McLaren
+1984,2,71.5,7,prost,Alain Prost,French,McLaren
+1984,3,34,0,angelis,Elio de Angelis,Italian,Team Lotus
+1984,4,30.5,1,alboreto,Michele Alboreto,Italian,Ferrari
+1984,5,29,2,piquet,Nelson Piquet,Brazilian,Brabham
+1984,6,27,0,arnoux,René Arnoux,French,Ferrari
+1984,7,23,0,warwick,Derek Warwick,British,Renault
+1984,8,20.5,1,keke_rosberg,Keke Rosberg,Finnish,Williams
+1984,9,13,0,senna,Ayrton Senna,Brazilian,Toleman
+1984,10,13,0,mansell,Nigel Mansell,British,Team Lotus
+1984,11,11,0,tambay,Patrick Tambay,French,Renault
+1984,12,9,0,fabi,Teo Fabi,Italian,Brabham
+1984,13,8,0,patrese,Riccardo Patrese,Italian,Alfa Romeo
+1984,14,5,0,laffite,Jacques Laffite,French,Williams
+1984,15,5,0,boutsen,Thierry Boutsen,Belgian,Arrows
+1984,16,3,0,cheever,Eddie Cheever,American,Alfa Romeo
+1984,17,3,0,johansson,Stefan Johansson,Swedish,Toleman
+1984,18,3,0,cesaris,Andrea de Cesaris,Italian,Ligier
+1984,19,2,0,ghinzani,Piercarlo Ghinzani,Italian,Osella
+1984,20,1,0,surer,Marc Surer,Swiss,Arrows
+1984,,0,0,gartner,Jo Gartner,Austrian,Osella
+1984,,0,0,berger,Gerhard Berger,Austrian,ATS
+1984,,0,0,hesnault,François Hesnault,French,Ligier
+1984,,0,0,corrado_fabi,Corrado Fabi,Italian,Brabham
+1984,,0,0,baldi,Mauro Baldi,Italian,Spirit
+1984,,0,0,manfred_winkelhock,Manfred Winkelhock,German,Brabham
+1984,,0,0,palmer,Jonathan Palmer,British,RAM
+1984,,0,0,rothengatter,Huub Rothengatter,Dutch,Spirit
+1984,,0,0,cecotto,Johnny Cecotto,Venezuelan,Toleman
+1984,,0,0,alliot,Philippe Alliot,French,RAM
+1985,1,73,5,prost,Alain Prost,French,McLaren
+1985,2,53,2,alboreto,Michele Alboreto,Italian,Ferrari
+1985,3,40,2,keke_rosberg,Keke Rosberg,Finnish,Williams
+1985,4,38,2,senna,Ayrton Senna,Brazilian,Team Lotus
+1985,5,33,1,angelis,Elio de Angelis,Italian,Team Lotus
+1985,6,31,2,mansell,Nigel Mansell,British,Williams
+1985,7,26,0,johansson,Stefan Johansson,Swedish,Ferrari
+1985,8,21,1,piquet,Nelson Piquet,Brazilian,Brabham
+1985,9,16,0,laffite,Jacques Laffite,French,Ligier
+1985,10,14,1,lauda,Niki Lauda,Austrian,McLaren
+1985,11,11,0,boutsen,Thierry Boutsen,Belgian,Arrows
+1985,12,11,0,tambay,Patrick Tambay,French,Renault
+1985,13,5,0,surer,Marc Surer,Swiss,Brabham
+1985,14,5,0,warwick,Derek Warwick,British,Renault
+1985,15,4,0,streiff,Philippe Streiff,French,Tyrrell
+1985,16,4,0,bellof,Stefan Bellof,German,Tyrrell
+1985,17,3,0,cesaris,Andrea de Cesaris,Italian,Ligier
+1985,18,3,0,capelli,Ivan Capelli,Italian,Tyrrell
+1985,19,3,0,arnoux,René Arnoux,French,Ferrari
+1985,20,3,0,berger,Gerhard Berger,Austrian,Arrows
+1985,,0,0,brundle,Martin Brundle,British,Tyrrell
+1985,,0,0,rothengatter,Huub Rothengatter,Dutch,Osella
+1985,,0,0,watson,John Watson,British,McLaren
+1985,,0,0,martini,Pierluigi Martini,Italian,Minardi
+1985,,0,0,patrese,Riccardo Patrese,Italian,Alfa Romeo
+1985,,0,0,cheever,Eddie Cheever,American,Alfa Romeo
+1985,,0,0,ghinzani,Piercarlo Ghinzani,Italian,Toleman
+1985,,0,0,alliot,Philippe Alliot,French,RAM
+1985,,0,0,palmer,Jonathan Palmer,British,Zakspeed
+1985,,0,0,manfred_winkelhock,Manfred Winkelhock,German,RAM
+1986,1,72,4,prost,Alain Prost,French,McLaren
+1986,2,70,5,mansell,Nigel Mansell,British,Williams
+1986,3,69,4,piquet,Nelson Piquet,Brazilian,Williams
+1986,4,55,2,senna,Ayrton Senna,Brazilian,Team Lotus
+1986,5,23,0,johansson,Stefan Johansson,Swedish,Ferrari
+1986,6,22,0,keke_rosberg,Keke Rosberg,Finnish,McLaren
+1986,7,17,1,berger,Gerhard Berger,Austrian,Benetton
+1986,8,14,0,laffite,Jacques Laffite,French,Ligier
+1986,9,14,0,alboreto,Michele Alboreto,Italian,Ferrari
+1986,10,14,0,arnoux,René Arnoux,French,Ligier
+1986,11,8,0,brundle,Martin Brundle,British,Tyrrell
+1986,12,4,0,jones,Alan Jones,Australian,Lola
+1986,13,3,0,dumfries,Johnny Dumfries,British,Team Lotus
+1986,14,3,0,streiff,Philippe Streiff,French,Tyrrell
+1986,15,2,0,tambay,Patrick Tambay,French,Lola
+1986,16,2,0,fabi,Teo Fabi,Italian,Benetton
+1986,17,2,0,patrese,Riccardo Patrese,Italian,Brabham
+1986,18,1,0,danner,Christian Danner,German,Arrows
+1986,19,1,0,alliot,Philippe Alliot,French,Ligier
+1986,,0,0,boutsen,Thierry Boutsen,Belgian,Arrows
+1986,,0,0,warwick,Derek Warwick,British,Brabham
+1986,,0,0,palmer,Jonathan Palmer,British,Zakspeed
+1986,,0,0,rothengatter,Huub Rothengatter,Dutch,Zakspeed
+1986,,0,0,cesaris,Andrea de Cesaris,Italian,Minardi
+1986,,0,0,angelis,Elio de Angelis,Italian,Brabham
+1986,,0,0,surer,Marc Surer,Swiss,Arrows
+1986,,0,0,ghinzani,Piercarlo Ghinzani,Italian,Osella
+1986,,0,0,berg,Allen Berg,Canadian,Osella
+1986,,0,0,nannini,Alessandro Nannini,Italian,Minardi
+1986,,0,0,caffi,Alex Caffi,Italian,Osella
+1987,1,73,3,piquet,Nelson Piquet,Brazilian,Williams
+1987,2,61,6,mansell,Nigel Mansell,British,Williams
+1987,3,57,2,senna,Ayrton Senna,Brazilian,Team Lotus
+1987,4,46,3,prost,Alain Prost,French,McLaren
+1987,5,36,2,berger,Gerhard Berger,Austrian,Ferrari
+1987,6,30,0,johansson,Stefan Johansson,Swedish,McLaren
+1987,7,17,0,alboreto,Michele Alboreto,Italian,Ferrari
+1987,8,16,0,boutsen,Thierry Boutsen,Belgian,Benetton
+1987,9,12,0,fabi,Teo Fabi,Italian,Benetton
+1987,10,8,0,cheever,Eddie Cheever,American,Arrows
+1987,11,7,0,palmer,Jonathan Palmer,British,Tyrrell
+1987,12,7,0,satoru_nakajima,Satoru Nakajima,Japanese,Team Lotus
+1987,13,6,0,patrese,Riccardo Patrese,Italian,Williams
+1987,14,4,0,cesaris,Andrea de Cesaris,Italian,Brabham
+1987,15,4,0,streiff,Philippe Streiff,French,Tyrrell
+1987,16,3,0,warwick,Derek Warwick,British,Arrows
+1987,17,3,0,alliot,Philippe Alliot,French,Larrousse
+1987,18,2,0,brundle,Martin Brundle,British,Zakspeed
+1987,19,1,0,capelli,Ivan Capelli,Italian,March
+1987,20,1,0,arnoux,René Arnoux,French,Ligier
+1987,21,1,0,moreno,Roberto Moreno,Brazilian,AGS
+1987,,0,0,dalmas,Yannick Dalmas,French,Larrousse
+1987,,0,0,danner,Christian Danner,German,Zakspeed
+1987,,0,0,ghinzani,Piercarlo Ghinzani,Italian,Ligier
+1987,,0,0,fabre,Pascal Fabre,French,AGS
+1987,,0,0,nannini,Alessandro Nannini,Italian,Minardi
+1987,,0,0,caffi,Alex Caffi,Italian,Osella
+1987,,0,0,campos,Adrián Campos,Spanish,Minardi
+1987,,0,0,forini,Franco Forini,Swiss,Osella
+1987,,0,0,tarquini,Gabriele Tarquini,Italian,Osella
+1988,1,90,8,senna,Ayrton Senna,Brazilian,McLaren
+1988,2,87,7,prost,Alain Prost,French,McLaren
+1988,3,41,1,berger,Gerhard Berger,Austrian,Ferrari
+1988,4,27,0,boutsen,Thierry Boutsen,Belgian,Benetton
+1988,5,24,0,alboreto,Michele Alboreto,Italian,Ferrari
+1988,6,22,0,piquet,Nelson Piquet,Brazilian,Team Lotus
+1988,7,17,0,capelli,Ivan Capelli,Italian,March
+1988,8,17,0,warwick,Derek Warwick,British,Arrows
+1988,9,12,0,mansell,Nigel Mansell,British,Williams
+1988,10,12,0,nannini,Alessandro Nannini,Italian,Benetton
+1988,11,8,0,patrese,Riccardo Patrese,Italian,Williams
+1988,12,6,0,cheever,Eddie Cheever,American,Arrows
+1988,13,5,0,gugelmin,Maurício Gugelmin,Brazilian,March
+1988,14,5,0,palmer,Jonathan Palmer,British,Tyrrell
+1988,15,3,0,cesaris,Andrea de Cesaris,Italian,Rial
+1988,16,1,0,satoru_nakajima,Satoru Nakajima,Japanese,Team Lotus
+1988,17,1,0,martini,Pierluigi Martini,Italian,Minardi
+1988,,0,0,dalmas,Yannick Dalmas,French,Larrousse
+1988,,0,0,caffi,Alex Caffi,Italian,Dallara
+1988,,0,0,brundle,Martin Brundle,British,Williams
+1988,,0,0,streiff,Philippe Streiff,French,AGS
+1988,,0,0,sala,Luis Pérez-Sala,Spanish,Minardi
+1988,,0,0,tarquini,Gabriele Tarquini,Italian,Coloni
+1988,,0,0,alliot,Philippe Alliot,French,Larrousse
+1988,,0,0,johansson,Stefan Johansson,Swedish,Ligier
+1988,,0,0,bailey,Julian Bailey,British,Tyrrell
+1988,,0,0,larini,Nicola Larini,Italian,Osella
+1988,,0,0,arnoux,René Arnoux,French,Ligier
+1988,,0,0,modena,Stefano Modena,Italian,Euro Brun
+1988,,0,0,schlesser,Jean-Louis Schlesser,French,Williams
+1989,1,76,4,prost,Alain Prost,French,McLaren
+1989,2,60,6,senna,Ayrton Senna,Brazilian,McLaren
+1989,3,40,0,patrese,Riccardo Patrese,Italian,Williams
+1989,4,38,2,mansell,Nigel Mansell,British,Ferrari
+1989,5,37,2,boutsen,Thierry Boutsen,Belgian,Williams
+1989,6,32,1,nannini,Alessandro Nannini,Italian,Benetton
+1989,7,21,1,berger,Gerhard Berger,Austrian,Ferrari
+1989,8,12,0,piquet,Nelson Piquet,Brazilian,Team Lotus
+1989,9,8,0,alesi,Jean Alesi,French,Tyrrell
+1989,10,7,0,warwick,Derek Warwick,British,Arrows
+1989,11,6,0,cheever,Eddie Cheever,American,Arrows
+1989,12,6,0,johansson,Stefan Johansson,Swedish,Onyx
+1989,13,6,0,alboreto,Michele Alboreto,Italian,Larrousse
+1989,14,5,0,herbert,Johnny Herbert,British,Tyrrell
+1989,15,5,0,martini,Pierluigi Martini,Italian,Minardi
+1989,16,4,0,gugelmin,Maurício Gugelmin,Brazilian,March
+1989,17,4,0,cesaris,Andrea de Cesaris,Italian,Dallara
+1989,18,4,0,modena,Stefano Modena,Italian,Brabham
+1989,19,4,0,caffi,Alex Caffi,Italian,Dallara
+1989,20,4,0,brundle,Martin Brundle,British,Brabham
+1989,21,3,0,satoru_nakajima,Satoru Nakajima,Japanese,Team Lotus
+1989,22,3,0,danner,Christian Danner,German,Rial
+1989,23,2,0,pirro,Emanuele Pirro,Italian,Benetton
+1989,24,2,0,arnoux,René Arnoux,French,Ligier
+1989,25,2,0,palmer,Jonathan Palmer,British,Tyrrell
+1989,26,1,0,grouillard,Olivier Grouillard,French,Ligier
+1989,27,1,0,tarquini,Gabriele Tarquini,Italian,AGS
+1989,28,1,0,sala,Luis Pérez-Sala,Spanish,Minardi
+1989,29,1,0,alliot,Philippe Alliot,French,Larrousse
+1989,,0,0,capelli,Ivan Capelli,Italian,March
+1990,1,78,6,senna,Ayrton Senna,Brazilian,McLaren
+1990,2,71,5,prost,Alain Prost,French,Ferrari
+1990,3,43,2,piquet,Nelson Piquet,Brazilian,Benetton
+1990,4,43,0,berger,Gerhard Berger,Austrian,McLaren
+1990,5,37,1,mansell,Nigel Mansell,British,Ferrari
+1990,6,34,1,boutsen,Thierry Boutsen,Belgian,Williams
+1990,7,23,1,patrese,Riccardo Patrese,Italian,Williams
+1990,8,21,0,nannini,Alessandro Nannini,Italian,Benetton
+1990,9,13,0,alesi,Jean Alesi,French,Tyrrell
+1990,10,6,0,capelli,Ivan Capelli,Italian,Leyton House
+1990,11,6,0,moreno,Roberto Moreno,Brazilian,Benetton
+1990,12,6,0,suzuki,Aguri Suzuki,Japanese,Larrousse
+1990,13,5,0,bernard,Éric Bernard,French,Larrousse
+1990,14,3,0,warwick,Derek Warwick,British,Team Lotus
+1990,15,3,0,satoru_nakajima,Satoru Nakajima,Japanese,Tyrrell
+1990,16,2,0,caffi,Alex Caffi,Italian,Arrows
+1990,17,2,0,modena,Stefano Modena,Italian,Brabham
+1990,18,1,0,gugelmin,Maurício Gugelmin,Brazilian,Leyton House
+1990,,0,0,larini,Nicola Larini,Italian,Ligier
+1990,,0,0,donnelly,Martin Donnelly,British,Team Lotus
+1990,,0,0,martini,Pierluigi Martini,Italian,Minardi
+1990,,0,0,foitek,Gregor Foitek,Swiss,Onyx
+1990,,0,0,alliot,Philippe Alliot,French,Ligier
+1990,,0,0,alboreto,Michele Alboreto,Italian,Arrows
+1990,,0,0,dalmas,Yannick Dalmas,French,AGS
+1990,,0,0,pirro,Emanuele Pirro,Italian,Dallara
+1990,,0,0,cesaris,Andrea de Cesaris,Italian,Dallara
+1990,,0,0,barilla,Paolo Barilla,Italian,Minardi
+1990,,0,0,lehto,Jyrki Järvilehto,Finnish,Onyx
+1990,,0,0,schneider,Bernd Schneider,German,Arrows
+1991,1,96,7,senna,Ayrton Senna,Brazilian,McLaren
+1991,2,72,5,mansell,Nigel Mansell,British,Williams
+1991,3,53,2,patrese,Riccardo Patrese,Italian,Williams
+1991,4,43,1,berger,Gerhard Berger,Austrian,McLaren
+1991,5,34,0,prost,Alain Prost,French,Ferrari
+1991,6,26.5,1,piquet,Nelson Piquet,Brazilian,Benetton
+1991,7,21,0,alesi,Jean Alesi,French,Ferrari
+1991,8,10,0,modena,Stefano Modena,Italian,Tyrrell
+1991,9,9,0,cesaris,Andrea de Cesaris,Italian,Jordan
+1991,10,8,0,moreno,Roberto Moreno,Brazilian,Minardi
+1991,11,6,0,martini,Pierluigi Martini,Italian,Minardi
+1991,12,4,0,lehto,Jyrki Järvilehto,Finnish,Dallara
+1991,13,4,0,gachot,Bertrand Gachot,Belgian,Larrousse
+1991,14,4,0,michael_schumacher,Michael Schumacher,German,Benetton
+1991,15,2,0,satoru_nakajima,Satoru Nakajima,Japanese,Tyrrell
+1991,16,2,0,hakkinen,Mika Häkkinen,Finnish,Team Lotus
+1991,17,2,0,brundle,Martin Brundle,British,Brabham
+1991,18,1,0,pirro,Emanuele Pirro,Italian,Dallara
+1991,19,1,0,blundell,Mark Blundell,British,Brabham
+1991,20,1,0,capelli,Ivan Capelli,Italian,Leyton House
+1991,21,1,0,bernard,Éric Bernard,French,Lola
+1991,22,1,0,suzuki,Aguri Suzuki,Japanese,Lola
+1991,23,1,0,bailey,Julian Bailey,British,Team Lotus
+1991,24,0.5,0,morbidelli,Gianni Morbidelli,Italian,Ferrari
+1991,,0,0,gugelmin,Maurício Gugelmin,Brazilian,Leyton House
+1991,,0,0,boutsen,Thierry Boutsen,Belgian,Ligier
+1991,,0,0,herbert,Johnny Herbert,British,Team Lotus
+1991,,0,0,larini,Nicola Larini,Italian,Lambo
+1991,,0,0,comas,Érik Comas,French,Ligier
+1991,,0,0,tarquini,Gabriele Tarquini,Italian,Fondmetal
+1992,1,108,9,mansell,Nigel Mansell,British,Williams
+1992,2,56,1,patrese,Riccardo Patrese,Italian,Williams
+1992,3,53,1,michael_schumacher,Michael Schumacher,German,Benetton
+1992,4,50,3,senna,Ayrton Senna,Brazilian,McLaren
+1992,5,49,2,berger,Gerhard Berger,Austrian,McLaren
+1992,6,38,0,brundle,Martin Brundle,British,Benetton
+1992,7,18,0,alesi,Jean Alesi,French,Ferrari
+1992,8,11,0,hakkinen,Mika Häkkinen,Finnish,Team Lotus
+1992,9,8,0,cesaris,Andrea de Cesaris,Italian,Tyrrell
+1992,10,6,0,alboreto,Michele Alboreto,Italian,Footwork
+1992,11,4,0,comas,Érik Comas,French,Ligier
+1992,12,3,0,wendlinger,Karl Wendlinger,Austrian,March
+1992,13,3,0,capelli,Ivan Capelli,Italian,Ferrari
+1992,14,2,0,boutsen,Thierry Boutsen,Belgian,Ligier
+1992,15,2,0,herbert,Johnny Herbert,British,Team Lotus
+1992,16,2,0,martini,Pierluigi Martini,Italian,Dallara
+1992,17,1,0,modena,Stefano Modena,Italian,Jordan
+1992,18,1,0,fittipaldi,Christian Fittipaldi,Brazilian,Minardi
+1992,19,1,0,gachot,Bertrand Gachot,Belgian,Larrousse
+1992,,0,0,suzuki,Aguri Suzuki,Japanese,Footwork
+1992,,0,0,lehto,Jyrki Järvilehto,Finnish,Dallara
+1992,,0,0,morbidelli,Gianni Morbidelli,Italian,Minardi
+1992,,0,0,gugelmin,Maurício Gugelmin,Brazilian,Jordan
+1992,,0,0,grouillard,Olivier Grouillard,French,Tyrrell
+1992,,0,0,katayama,Ukyo Katayama,Japanese,Larrousse
+1992,,0,0,belmondo,Paul Belmondo,French,March
+1992,,0,0,poele,Eric van de Poele,Belgian,Fondmetal
+1992,,0,0,naspetti,Emanuele Naspetti,Italian,March
+1992,,0,0,larini,Nicola Larini,Italian,Ferrari
+1992,,0,0,damon_hill,Damon Hill,British,Brabham
+1993,1,99,7,prost,Alain Prost,French,Williams
+1993,2,73,5,senna,Ayrton Senna,Brazilian,McLaren
+1993,3,69,3,damon_hill,Damon Hill,British,Williams
+1993,4,52,1,michael_schumacher,Michael Schumacher,German,Benetton
+1993,5,20,0,patrese,Riccardo Patrese,Italian,Benetton
+1993,6,16,0,alesi,Jean Alesi,French,Ferrari
+1993,7,13,0,brundle,Martin Brundle,British,Ligier
+1993,8,12,0,berger,Gerhard Berger,Austrian,Ferrari
+1993,9,11,0,herbert,Johnny Herbert,British,Team Lotus
+1993,10,10,0,blundell,Mark Blundell,British,Ligier
+1993,11,7,0,andretti,Michael Andretti,American,McLaren
+1993,12,7,0,wendlinger,Karl Wendlinger,Austrian,Sauber
+1993,13,5,0,lehto,Jyrki Järvilehto,Finnish,Sauber
+1993,14,5,0,fittipaldi,Christian Fittipaldi,Brazilian,Minardi
+1993,15,4,0,hakkinen,Mika Häkkinen,Finnish,McLaren
+1993,16,4,0,warwick,Derek Warwick,British,Footwork
+1993,17,2,0,alliot,Philippe Alliot,French,Larrousse
+1993,18,2,0,barrichello,Rubens Barrichello,Brazilian,Jordan
+1993,19,2,0,barbazza,Fabrizio Barbazza,Italian,Minardi
+1993,20,1,0,zanardi,Alessandro Zanardi,Italian,Team Lotus
+1993,21,1,0,comas,Érik Comas,French,Larrousse
+1993,22,1,0,irvine,Eddie Irvine,British,Jordan
+1993,,0,0,martini,Pierluigi Martini,Italian,Minardi
+1993,,0,0,suzuki,Aguri Suzuki,Japanese,Footwork
+1993,,0,0,badoer,Luca Badoer,Italian,Lola
+1993,,0,0,boutsen,Thierry Boutsen,Belgian,Jordan
+1993,,0,0,cesaris,Andrea de Cesaris,Italian,Tyrrell
+1993,,0,0,katayama,Ukyo Katayama,Japanese,Tyrrell
+1993,,0,0,alboreto,Michele Alboreto,Italian,Lola
+1993,,0,0,lamy,Pedro Lamy,Portuguese,Team Lotus
+1994,1,92,8,michael_schumacher,Michael Schumacher,German,Benetton
+1994,2,91,6,damon_hill,Damon Hill,British,Williams
+1994,3,41,1,berger,Gerhard Berger,Austrian,Ferrari
+1994,4,26,0,hakkinen,Mika Häkkinen,Finnish,McLaren
+1994,5,24,0,alesi,Jean Alesi,French,Ferrari
+1994,6,19,0,barrichello,Rubens Barrichello,Brazilian,Jordan
+1994,7,16,0,brundle,Martin Brundle,British,McLaren
+1994,8,14,0,coulthard,David Coulthard,British,Williams
+1994,9,13,1,mansell,Nigel Mansell,British,Williams
+1994,10,10,0,verstappen,Jos Verstappen,Dutch,Benetton
+1994,11,9,0,panis,Olivier Panis,French,Ligier
+1994,12,8,0,blundell,Mark Blundell,British,Tyrrell
+1994,13,7,0,frentzen,Heinz-Harald Frentzen,German,Sauber
+1994,14,6,0,larini,Nicola Larini,Italian,Ferrari
+1994,15,6,0,fittipaldi,Christian Fittipaldi,Brazilian,Footwork
+1994,16,6,0,irvine,Eddie Irvine,British,Jordan
+1994,17,5,0,katayama,Ukyo Katayama,Japanese,Tyrrell
+1994,18,4,0,bernard,Éric Bernard,French,Team Lotus
+1994,19,4,0,wendlinger,Karl Wendlinger,Austrian,Sauber
+1994,20,4,0,cesaris,Andrea de Cesaris,Italian,Sauber
+1994,21,4,0,martini,Pierluigi Martini,Italian,Minardi
+1994,22,3,0,morbidelli,Gianni Morbidelli,Italian,Footwork
+1994,23,2,0,comas,Érik Comas,French,Larrousse
+1994,24,1,0,lehto,Jyrki Järvilehto,Finnish,Sauber
+1994,25,1,0,alboreto,Michele Alboreto,Italian,Minardi
+1994,,0,0,herbert,Johnny Herbert,British,Benetton
+1994,,0,0,beretta,Olivier Beretta,Monegasque,Larrousse
+1994,,0,0,lamy,Pedro Lamy,Portuguese,Team Lotus
+1994,,0,0,gounon,Jean-Marc Gounon,French,Simtek
+1994,,0,0,zanardi,Alessandro Zanardi,Italian,Team Lotus
+1995,1,102,9,michael_schumacher,Michael Schumacher,German,Benetton
+1995,2,69,4,damon_hill,Damon Hill,British,Williams
+1995,3,49,1,coulthard,David Coulthard,British,Williams
+1995,4,45,2,herbert,Johnny Herbert,British,Benetton
+1995,5,42,1,alesi,Jean Alesi,French,Ferrari
+1995,6,31,0,berger,Gerhard Berger,Austrian,Ferrari
+1995,7,17,0,hakkinen,Mika Häkkinen,Finnish,McLaren
+1995,8,16,0,panis,Olivier Panis,French,Ligier
+1995,9,15,0,frentzen,Heinz-Harald Frentzen,German,Sauber
+1995,10,13,0,blundell,Mark Blundell,British,McLaren
+1995,11,11,0,barrichello,Rubens Barrichello,Brazilian,Jordan
+1995,12,10,0,irvine,Eddie Irvine,British,Jordan
+1995,13,7,0,brundle,Martin Brundle,British,Ligier
+1995,14,5,0,morbidelli,Gianni Morbidelli,Italian,Footwork
+1995,15,5,0,salo,Mika Salo,Finnish,Tyrrell
+1995,16,3,0,boullion,Jean-Christophe Boullion,French,Sauber
+1995,17,1,0,suzuki,Aguri Suzuki,Japanese,Ligier
+1995,18,1,0,lamy,Pedro Lamy,Portuguese,Minardi
+1995,,0,0,martini,Pierluigi Martini,Italian,Minardi
+1995,,0,0,katayama,Ukyo Katayama,Japanese,Tyrrell
+1995,,0,0,diniz,Pedro Diniz,Brazilian,Forti
+1995,,0,0,papis,Massimiliano Papis,Italian,Footwork
+1995,,0,0,badoer,Luca Badoer,Italian,Minardi
+1995,,0,0,inoue,Taki Inoue,Japanese,Footwork
+1995,,0,0,montermini,Andrea Montermini,Italian,Pacific
+1995,,0,0,gachot,Bertrand Gachot,Belgian,Pacific
+1995,,0,0,schiattarella,Domenico Schiattarella,Italian,Simtek
+1995,,0,0,wendlinger,Karl Wendlinger,Austrian,Sauber
+1995,,0,0,mansell,Nigel Mansell,British,McLaren
+1995,,0,0,magnussen,Jan Magnussen,Danish,McLaren
+1996,1,97,8,damon_hill,Damon Hill,British,Williams
+1996,2,78,4,villeneuve,Jacques Villeneuve,Canadian,Williams
+1996,3,59,3,michael_schumacher,Michael Schumacher,German,Ferrari
+1996,4,47,0,alesi,Jean Alesi,French,Benetton
+1996,5,31,0,hakkinen,Mika Häkkinen,Finnish,McLaren
+1996,6,21,0,berger,Gerhard Berger,Austrian,Benetton
+1996,7,18,0,coulthard,David Coulthard,British,McLaren
+1996,8,14,0,barrichello,Rubens Barrichello,Brazilian,Jordan
+1996,9,13,1,panis,Olivier Panis,French,Ligier
+1996,10,11,0,irvine,Eddie Irvine,British,Ferrari
+1996,11,8,0,brundle,Martin Brundle,British,Jordan
+1996,12,7,0,frentzen,Heinz-Harald Frentzen,German,Sauber
+1996,13,5,0,salo,Mika Salo,Finnish,Tyrrell
+1996,14,4,0,herbert,Johnny Herbert,British,Sauber
+1996,15,2,0,diniz,Pedro Diniz,Brazilian,Ligier
+1996,16,1,0,verstappen,Jos Verstappen,Dutch,Footwork
+1996,,0,0,katayama,Ukyo Katayama,Japanese,Tyrrell
+1996,,0,0,rosset,Ricardo Rosset,Brazilian,Footwork
+1996,,0,0,fisichella,Giancarlo Fisichella,Italian,Minardi
+1996,,0,0,lamy,Pedro Lamy,Portuguese,Minardi
+1996,,0,0,badoer,Luca Badoer,Italian,Forti
+1996,,0,0,lavaggi,Giovanni Lavaggi,Italian,Minardi
+1996,,0,0,montermini,Andrea Montermini,Italian,Forti
+1996,,0,0,marques,Tarso Marques,Brazilian,Minardi
+1997,1,81,7,villeneuve,Jacques Villeneuve,Canadian,Williams
+1997,2,42,1,frentzen,Heinz-Harald Frentzen,German,Williams
+1997,3,36,2,coulthard,David Coulthard,British,McLaren
+1997,4,36,0,alesi,Jean Alesi,French,Benetton
+1997,5,27,1,berger,Gerhard Berger,Austrian,Benetton
+1997,6,27,1,hakkinen,Mika Häkkinen,Finnish,McLaren
+1997,7,24,0,irvine,Eddie Irvine,British,Ferrari
+1997,8,20,0,fisichella,Giancarlo Fisichella,Italian,Jordan
+1997,9,16,0,panis,Olivier Panis,French,Prost
+1997,10,15,0,herbert,Johnny Herbert,British,Sauber
+1997,11,13,0,ralf_schumacher,Ralf Schumacher,German,Jordan
+1997,12,7,0,damon_hill,Damon Hill,British,Arrows
+1997,13,6,0,barrichello,Rubens Barrichello,Brazilian,Stewart
+1997,14,4,0,wurz,Alexander Wurz,Austrian,Benetton
+1997,15,3,0,trulli,Jarno Trulli,Italian,Prost
+1997,16,2,0,diniz,Pedro Diniz,Brazilian,Arrows
+1997,17,2,0,salo,Mika Salo,Finnish,Tyrrell
+1997,18,2,0,nakano,Shinji Nakano,Japanese,Prost
+1997,19,1,0,larini,Nicola Larini,Italian,Sauber
+1997,,78,5,michael_schumacher,Michael Schumacher,German,Ferrari
+1997,,0,0,magnussen,Jan Magnussen,Danish,Stewart
+1997,,0,0,verstappen,Jos Verstappen,Dutch,Tyrrell
+1997,,0,0,morbidelli,Gianni Morbidelli,Italian,Sauber
+1997,,0,0,fontana,Norberto Fontana,Argentine,Sauber
+1997,,0,0,katayama,Ukyo Katayama,Japanese,Minardi
+1997,,0,0,marques,Tarso Marques,Brazilian,Minardi
+1998,1,100,8,hakkinen,Mika Häkkinen,Finnish,McLaren
+1998,2,86,6,michael_schumacher,Michael Schumacher,German,Ferrari
+1998,3,56,1,coulthard,David Coulthard,British,McLaren
+1998,4,47,0,irvine,Eddie Irvine,British,Ferrari
+1998,5,21,0,villeneuve,Jacques Villeneuve,Canadian,Williams
+1998,6,20,1,damon_hill,Damon Hill,British,Jordan
+1998,7,17,0,frentzen,Heinz-Harald Frentzen,German,Williams
+1998,8,17,0,wurz,Alexander Wurz,Austrian,Benetton
+1998,9,16,0,fisichella,Giancarlo Fisichella,Italian,Benetton
+1998,10,14,0,ralf_schumacher,Ralf Schumacher,German,Jordan
+1998,11,9,0,alesi,Jean Alesi,French,Sauber
+1998,12,4,0,barrichello,Rubens Barrichello,Brazilian,Stewart
+1998,13,3,0,salo,Mika Salo,Finnish,Arrows
+1998,14,3,0,diniz,Pedro Diniz,Brazilian,Arrows
+1998,15,1,0,herbert,Johnny Herbert,British,Sauber
+1998,16,1,0,trulli,Jarno Trulli,Italian,Prost
+1998,17,1,0,magnussen,Jan Magnussen,Danish,Stewart
+1998,,0,0,nakano,Shinji Nakano,Japanese,Minardi
+1998,,0,0,tuero,Esteban Tuero,Argentine,Minardi
+1998,,0,0,rosset,Ricardo Rosset,Brazilian,Tyrrell
+1998,,0,0,takagi,Toranosuke Takagi,Japanese,Tyrrell
+1998,,0,0,panis,Olivier Panis,French,Prost
+1998,,0,0,verstappen,Jos Verstappen,Dutch,Stewart
+1999,1,76,5,hakkinen,Mika Häkkinen,Finnish,McLaren
+1999,2,74,4,irvine,Eddie Irvine,British,Ferrari
+1999,3,54,2,frentzen,Heinz-Harald Frentzen,German,Jordan
+1999,4,48,2,coulthard,David Coulthard,British,McLaren
+1999,5,44,2,michael_schumacher,Michael Schumacher,German,Ferrari
+1999,6,35,0,ralf_schumacher,Ralf Schumacher,German,Williams
+1999,7,21,0,barrichello,Rubens Barrichello,Brazilian,Stewart
+1999,8,15,1,herbert,Johnny Herbert,British,Stewart
+1999,9,13,0,fisichella,Giancarlo Fisichella,Italian,Benetton
+1999,10,10,0,salo,Mika Salo,Finnish,Ferrari
+1999,11,7,0,trulli,Jarno Trulli,Italian,Prost
+1999,12,7,0,damon_hill,Damon Hill,British,Jordan
+1999,13,3,0,wurz,Alexander Wurz,Austrian,Benetton
+1999,14,3,0,diniz,Pedro Diniz,Brazilian,Sauber
+1999,15,2,0,alesi,Jean Alesi,French,Sauber
+1999,16,2,0,panis,Olivier Panis,French,Prost
+1999,17,1,0,gene,Marc Gené,Spanish,Minardi
+1999,18,1,0,rosa,Pedro de la Rosa,Spanish,Arrows
+1999,,0,0,zanardi,Alessandro Zanardi,Italian,Williams
+1999,,0,0,takagi,Toranosuke Takagi,Japanese,Arrows
+1999,,0,0,villeneuve,Jacques Villeneuve,Canadian,BAR
+1999,,0,0,zonta,Ricardo Zonta,Brazilian,BAR
+1999,,0,0,badoer,Luca Badoer,Italian,Minardi
+1999,,0,0,sarrazin,Stéphane Sarrazin,French,Minardi
+2000,1,108,9,michael_schumacher,Michael Schumacher,German,Ferrari
+2000,2,89,4,hakkinen,Mika Häkkinen,Finnish,McLaren
+2000,3,73,3,coulthard,David Coulthard,British,McLaren
+2000,4,62,1,barrichello,Rubens Barrichello,Brazilian,Ferrari
+2000,5,24,0,ralf_schumacher,Ralf Schumacher,German,Williams
+2000,6,18,0,fisichella,Giancarlo Fisichella,Italian,Benetton
+2000,7,17,0,villeneuve,Jacques Villeneuve,Canadian,BAR
+2000,8,12,0,button,Jenson Button,British,Williams
+2000,9,11,0,frentzen,Heinz-Harald Frentzen,German,Jordan
+2000,10,6,0,trulli,Jarno Trulli,Italian,Jordan
+2000,11,6,0,salo,Mika Salo,Finnish,Sauber
+2000,12,5,0,verstappen,Jos Verstappen,Dutch,Arrows
+2000,13,4,0,irvine,Eddie Irvine,British,Jaguar
+2000,14,3,0,zonta,Ricardo Zonta,Brazilian,BAR
+2000,15,2,0,wurz,Alexander Wurz,Austrian,Benetton
+2000,16,2,0,rosa,Pedro de la Rosa,Spanish,Arrows
+2000,,0,0,herbert,Johnny Herbert,British,Jaguar
+2000,,0,0,diniz,Pedro Diniz,Brazilian,Sauber
+2000,,0,0,gene,Marc Gené,Spanish,Minardi
+2000,,0,0,heidfeld,Nick Heidfeld,German,Prost
+2000,,0,0,mazzacane,Gastón Mazzacane,Argentine,Minardi
+2000,,0,0,alesi,Jean Alesi,French,Prost
+2000,,0,0,burti,Luciano Burti,Brazilian,Jaguar
+2001,1,123,9,michael_schumacher,Michael Schumacher,German,Ferrari
+2001,2,65,2,coulthard,David Coulthard,British,McLaren
+2001,3,56,0,barrichello,Rubens Barrichello,Brazilian,Ferrari
+2001,4,49,3,ralf_schumacher,Ralf Schumacher,German,Williams
+2001,5,37,2,hakkinen,Mika Häkkinen,Finnish,McLaren
+2001,6,31,1,montoya,Juan Pablo Montoya,Colombian,Williams
+2001,7,12,0,villeneuve,Jacques Villeneuve,Canadian,BAR
+2001,8,12,0,heidfeld,Nick Heidfeld,German,Sauber
+2001,9,12,0,trulli,Jarno Trulli,Italian,Jordan
+2001,10,9,0,raikkonen,Kimi Räikkönen,Finnish,Sauber
+2001,11,8,0,fisichella,Giancarlo Fisichella,Italian,Benetton
+2001,12,6,0,irvine,Eddie Irvine,British,Jaguar
+2001,13,6,0,frentzen,Heinz-Harald Frentzen,German,Prost
+2001,14,5,0,panis,Olivier Panis,French,BAR
+2001,15,5,0,alesi,Jean Alesi,French,Jordan
+2001,16,3,0,rosa,Pedro de la Rosa,Spanish,Jaguar
+2001,17,2,0,button,Jenson Button,British,Benetton
+2001,18,1,0,verstappen,Jos Verstappen,Dutch,Arrows
+2001,,0,0,zonta,Ricardo Zonta,Brazilian,Jordan
+2001,,0,0,burti,Luciano Burti,Brazilian,Prost
+2001,,0,0,bernoldi,Enrique Bernoldi,Brazilian,Arrows
+2001,,0,0,marques,Tarso Marques,Brazilian,Minardi
+2001,,0,0,alonso,Fernando Alonso,Spanish,Minardi
+2001,,0,0,enge,Tomáš Enge,Czech,Prost
+2001,,0,0,mazzacane,Gastón Mazzacane,Argentine,Prost
+2001,,0,0,yoong,Alex Yoong,Malaysian,Minardi
+2002,1,144,11,michael_schumacher,Michael Schumacher,German,Ferrari
+2002,2,77,4,barrichello,Rubens Barrichello,Brazilian,Ferrari
+2002,3,50,0,montoya,Juan Pablo Montoya,Colombian,Williams
+2002,4,42,1,ralf_schumacher,Ralf Schumacher,German,Williams
+2002,5,41,1,coulthard,David Coulthard,British,McLaren
+2002,6,24,0,raikkonen,Kimi Räikkönen,Finnish,McLaren
+2002,7,14,0,button,Jenson Button,British,Renault
+2002,8,9,0,trulli,Jarno Trulli,Italian,Renault
+2002,9,8,0,irvine,Eddie Irvine,British,Jaguar
+2002,10,7,0,heidfeld,Nick Heidfeld,German,Sauber
+2002,11,7,0,fisichella,Giancarlo Fisichella,Italian,Jordan
+2002,12,4,0,villeneuve,Jacques Villeneuve,Canadian,BAR
+2002,13,4,0,massa,Felipe Massa,Brazilian,Sauber
+2002,14,3,0,panis,Olivier Panis,French,BAR
+2002,15,2,0,sato,Takuma Sato,Japanese,Jordan
+2002,16,2,0,webber,Mark Webber,Australian,Minardi
+2002,17,2,0,salo,Mika Salo,Finnish,Toyota
+2002,18,2,0,frentzen,Heinz-Harald Frentzen,German,Sauber
+2002,19,0,0,mcnish,Allan McNish,British,Toyota
+2002,20,0,0,yoong,Alex Yoong,Malaysian,Minardi
+2002,21,0,0,rosa,Pedro de la Rosa,Spanish,Jaguar
+2002,22,0,0,bernoldi,Enrique Bernoldi,Brazilian,Arrows
+2002,,0,0,davidson,Anthony Davidson,British,Minardi
+2003,1,93,6,michael_schumacher,Michael Schumacher,German,Ferrari
+2003,2,91,1,raikkonen,Kimi Räikkönen,Finnish,McLaren
+2003,3,82,2,montoya,Juan Pablo Montoya,Colombian,Williams
+2003,4,65,2,barrichello,Rubens Barrichello,Brazilian,Ferrari
+2003,5,58,2,ralf_schumacher,Ralf Schumacher,German,Williams
+2003,6,55,1,alonso,Fernando Alonso,Spanish,Renault
+2003,7,51,1,coulthard,David Coulthard,British,McLaren
+2003,8,33,0,trulli,Jarno Trulli,Italian,Renault
+2003,9,17,0,button,Jenson Button,British,BAR
+2003,10,17,0,webber,Mark Webber,Australian,Jaguar
+2003,11,13,0,frentzen,Heinz-Harald Frentzen,German,Sauber
+2003,12,12,1,fisichella,Giancarlo Fisichella,Italian,Jordan
+2003,13,10,0,matta,Cristiano da Matta,Brazilian,Toyota
+2003,14,6,0,heidfeld,Nick Heidfeld,German,Sauber
+2003,15,6,0,panis,Olivier Panis,French,Toyota
+2003,16,6,0,villeneuve,Jacques Villeneuve,Canadian,BAR
+2003,17,4,0,gene,Marc Gené,Spanish,Williams
+2003,18,3,0,sato,Takuma Sato,Japanese,BAR
+2003,19,1,0,firman,Ralph Firman,Irish,Jordan
+2003,20,1,0,wilson,Justin Wilson,British,Jaguar
+2003,21,0,0,pizzonia,Antônio Pizzonia,Brazilian,Jaguar
+2003,22,0,0,verstappen,Jos Verstappen,Dutch,Minardi
+2003,23,0,0,kiesa,Nicolas Kiesa,Danish,Minardi
+2003,24,0,0,baumgartner,Zsolt Baumgartner,Hungarian,Jordan
+2004,1,148,13,michael_schumacher,Michael Schumacher,German,Ferrari
+2004,2,114,2,barrichello,Rubens Barrichello,Brazilian,Ferrari
+2004,3,85,0,button,Jenson Button,British,BAR
+2004,4,59,0,alonso,Fernando Alonso,Spanish,Renault
+2004,5,58,1,montoya,Juan Pablo Montoya,Colombian,Williams
+2004,6,46,1,trulli,Jarno Trulli,Italian,Toyota
+2004,7,45,1,raikkonen,Kimi Räikkönen,Finnish,McLaren
+2004,8,34,0,sato,Takuma Sato,Japanese,BAR
+2004,9,24,0,ralf_schumacher,Ralf Schumacher,German,Williams
+2004,10,24,0,coulthard,David Coulthard,British,McLaren
+2004,11,22,0,fisichella,Giancarlo Fisichella,Italian,Sauber
+2004,12,12,0,massa,Felipe Massa,Brazilian,Sauber
+2004,13,7,0,webber,Mark Webber,Australian,Jaguar
+2004,14,6,0,panis,Olivier Panis,French,Toyota
+2004,15,6,0,pizzonia,Antônio Pizzonia,Brazilian,Williams
+2004,16,3,0,klien,Christian Klien,Austrian,Jaguar
+2004,17,3,0,matta,Cristiano da Matta,Brazilian,Toyota
+2004,18,3,0,heidfeld,Nick Heidfeld,German,Jordan
+2004,19,2,0,glock,Timo Glock,German,Jordan
+2004,20,1,0,baumgartner,Zsolt Baumgartner,Hungarian,Minardi
+2004,21,0,0,villeneuve,Jacques Villeneuve,Canadian,Renault
+2004,22,0,0,zonta,Ricardo Zonta,Brazilian,Toyota
+2004,23,0,0,gene,Marc Gené,Spanish,Williams
+2004,24,0,0,pantano,Giorgio Pantano,Italian,Jordan
+2004,25,0,0,bruni,Gianmaria Bruni,Italian,Minardi
+2005,1,133,7,alonso,Fernando Alonso,Spanish,Renault
+2005,2,112,7,raikkonen,Kimi Räikkönen,Finnish,McLaren
+2005,3,62,1,michael_schumacher,Michael Schumacher,German,Ferrari
+2005,4,60,3,montoya,Juan Pablo Montoya,Colombian,McLaren
+2005,5,58,1,fisichella,Giancarlo Fisichella,Italian,Renault
+2005,6,45,0,ralf_schumacher,Ralf Schumacher,German,Toyota
+2005,7,43,0,trulli,Jarno Trulli,Italian,Toyota
+2005,8,38,0,barrichello,Rubens Barrichello,Brazilian,Ferrari
+2005,9,37,0,button,Jenson Button,British,BAR
+2005,10,36,0,webber,Mark Webber,Australian,Williams
+2005,11,28,0,heidfeld,Nick Heidfeld,German,Williams
+2005,12,24,0,coulthard,David Coulthard,British,Red Bull
+2005,13,11,0,massa,Felipe Massa,Brazilian,Sauber
+2005,14,9,0,villeneuve,Jacques Villeneuve,Canadian,Sauber
+2005,15,9,0,klien,Christian Klien,Austrian,Red Bull
+2005,16,7,0,monteiro,Tiago Monteiro,Portuguese,Jordan
+2005,17,6,0,wurz,Alexander Wurz,Austrian,McLaren
+2005,18,5,0,karthikeyan,Narain Karthikeyan,Indian,Jordan
+2005,19,4,0,albers,Christijan Albers,Dutch,Minardi
+2005,20,4,0,rosa,Pedro de la Rosa,Spanish,McLaren
+2005,21,3,0,friesacher,Patrick Friesacher,Austrian,Minardi
+2005,22,2,0,pizzonia,Antônio Pizzonia,Brazilian,Williams
+2005,23,1,0,sato,Takuma Sato,Japanese,BAR
+2005,24,1,0,liuzzi,Vitantonio Liuzzi,Italian,Red Bull
+2005,25,0,0,doornbos,Robert Doornbos,Dutch,Minardi
+2005,,0,0,zonta,Ricardo Zonta,Brazilian,Toyota
+2005,,0,0,davidson,Anthony Davidson,British,BAR
+2006,1,134,7,alonso,Fernando Alonso,Spanish,Renault
+2006,2,121,7,michael_schumacher,Michael Schumacher,German,Ferrari
+2006,3,80,2,massa,Felipe Massa,Brazilian,Ferrari
+2006,4,72,1,fisichella,Giancarlo Fisichella,Italian,Renault
+2006,5,65,0,raikkonen,Kimi Räikkönen,Finnish,McLaren
+2006,6,56,1,button,Jenson Button,British,Honda
+2006,7,30,0,barrichello,Rubens Barrichello,Brazilian,Honda
+2006,8,26,0,montoya,Juan Pablo Montoya,Colombian,McLaren
+2006,9,23,0,heidfeld,Nick Heidfeld,German,BMW Sauber
+2006,10,20,0,ralf_schumacher,Ralf Schumacher,German,Toyota
+2006,11,19,0,rosa,Pedro de la Rosa,Spanish,McLaren
+2006,12,15,0,trulli,Jarno Trulli,Italian,Toyota
+2006,13,14,0,coulthard,David Coulthard,British,Red Bull
+2006,14,7,0,webber,Mark Webber,Australian,Williams
+2006,15,7,0,villeneuve,Jacques Villeneuve,Canadian,BMW Sauber
+2006,16,6,0,kubica,Robert Kubica,Polish,BMW Sauber
+2006,17,4,0,rosberg,Nico Rosberg,German,Williams
+2006,18,2,0,klien,Christian Klien,Austrian,Red Bull
+2006,19,1,0,liuzzi,Vitantonio Liuzzi,Italian,Toro Rosso
+2006,20,0,0,speed,Scott Speed,American,Toro Rosso
+2006,21,0,0,monteiro,Tiago Monteiro,Portuguese,Spyker MF1
+2006,22,0,0,albers,Christijan Albers,Dutch,Spyker MF1
+2006,23,0,0,sato,Takuma Sato,Japanese,Super Aguri
+2006,24,0,0,doornbos,Robert Doornbos,Dutch,Red Bull
+2006,25,0,0,ide,Yuji Ide,Japanese,Super Aguri
+2006,26,0,0,yamamoto,Sakon Yamamoto,Japanese,Super Aguri
+2006,27,0,0,montagny,Franck Montagny,French,Super Aguri
+2007,1,110,6,raikkonen,Kimi Räikkönen,Finnish,Ferrari
+2007,2,109,4,hamilton,Lewis Hamilton,British,McLaren
+2007,3,109,4,alonso,Fernando Alonso,Spanish,McLaren
+2007,4,94,3,massa,Felipe Massa,Brazilian,Ferrari
+2007,5,61,0,heidfeld,Nick Heidfeld,German,BMW Sauber
+2007,6,39,0,kubica,Robert Kubica,Polish,BMW Sauber
+2007,7,30,0,kovalainen,Heikki Kovalainen,Finnish,Renault
+2007,8,21,0,fisichella,Giancarlo Fisichella,Italian,Renault
+2007,9,20,0,rosberg,Nico Rosberg,German,Williams
+2007,10,14,0,coulthard,David Coulthard,British,Red Bull
+2007,11,13,0,wurz,Alexander Wurz,Austrian,Williams
+2007,12,10,0,webber,Mark Webber,Australian,Red Bull
+2007,13,8,0,trulli,Jarno Trulli,Italian,Toyota
+2007,14,6,0,vettel,Sebastian Vettel,German,Toro Rosso
+2007,15,6,0,button,Jenson Button,British,Honda
+2007,16,5,0,ralf_schumacher,Ralf Schumacher,German,Toyota
+2007,17,4,0,sato,Takuma Sato,Japanese,Super Aguri
+2007,18,3,0,liuzzi,Vitantonio Liuzzi,Italian,Toro Rosso
+2007,19,1,0,sutil,Adrian Sutil,German,Spyker
+2007,20,0,0,barrichello,Rubens Barrichello,Brazilian,Honda
+2007,21,0,0,speed,Scott Speed,American,Toro Rosso
+2007,22,0,0,nakajima,Kazuki Nakajima,Japanese,Williams
+2007,23,0,0,davidson,Anthony Davidson,British,Super Aguri
+2007,24,0,0,yamamoto,Sakon Yamamoto,Japanese,Spyker
+2007,25,0,0,albers,Christijan Albers,Dutch,Spyker
+2007,,0,0,markus_winkelhock,Markus Winkelhock,German,Spyker
+2008,1,98,5,hamilton,Lewis Hamilton,British,McLaren
+2008,2,97,6,massa,Felipe Massa,Brazilian,Ferrari
+2008,3,75,2,raikkonen,Kimi Räikkönen,Finnish,Ferrari
+2008,4,75,1,kubica,Robert Kubica,Polish,BMW Sauber
+2008,5,61,2,alonso,Fernando Alonso,Spanish,Renault
+2008,6,60,0,heidfeld,Nick Heidfeld,German,BMW Sauber
+2008,7,53,1,kovalainen,Heikki Kovalainen,Finnish,McLaren
+2008,8,35,1,vettel,Sebastian Vettel,German,Toro Rosso
+2008,9,31,0,trulli,Jarno Trulli,Italian,Toyota
+2008,10,25,0,glock,Timo Glock,German,Toyota
+2008,11,21,0,webber,Mark Webber,Australian,Red Bull
+2008,12,19,0,piquet_jr,Nelson Piquet Jr.,Brazilian,Renault
+2008,13,17,0,rosberg,Nico Rosberg,German,Williams
+2008,14,11,0,barrichello,Rubens Barrichello,Brazilian,Honda
+2008,15,9,0,nakajima,Kazuki Nakajima,Japanese,Williams
+2008,16,8,0,coulthard,David Coulthard,British,Red Bull
+2008,17,4,0,bourdais,Sébastien Bourdais,French,Toro Rosso
+2008,18,3,0,button,Jenson Button,British,Honda
+2008,19,0,0,fisichella,Giancarlo Fisichella,Italian,Force India
+2008,20,0,0,sutil,Adrian Sutil,German,Force India
+2008,21,0,0,sato,Takuma Sato,Japanese,Super Aguri
+2008,22,0,0,davidson,Anthony Davidson,British,Super Aguri
+2009,1,95,6,button,Jenson Button,British,Brawn
+2009,2,84,4,vettel,Sebastian Vettel,German,Red Bull
+2009,3,77,2,barrichello,Rubens Barrichello,Brazilian,Brawn
+2009,4,69.5,2,webber,Mark Webber,Australian,Red Bull
+2009,5,49,2,hamilton,Lewis Hamilton,British,McLaren
+2009,6,48,1,raikkonen,Kimi Räikkönen,Finnish,Ferrari
+2009,7,34.5,0,rosberg,Nico Rosberg,German,Williams
+2009,8,32.5,0,trulli,Jarno Trulli,Italian,Toyota
+2009,9,26,0,alonso,Fernando Alonso,Spanish,Renault
+2009,10,24,0,glock,Timo Glock,German,Toyota
+2009,11,22,0,massa,Felipe Massa,Brazilian,Ferrari
+2009,12,22,0,kovalainen,Heikki Kovalainen,Finnish,McLaren
+2009,13,19,0,heidfeld,Nick Heidfeld,German,BMW Sauber
+2009,14,17,0,kubica,Robert Kubica,Polish,BMW Sauber
+2009,15,8,0,fisichella,Giancarlo Fisichella,Italian,Ferrari
+2009,16,6,0,buemi,Sébastien Buemi,Swiss,Toro Rosso
+2009,17,5,0,sutil,Adrian Sutil,German,Force India
+2009,18,3,0,kobayashi,Kamui Kobayashi,Japanese,Toyota
+2009,19,2,0,bourdais,Sébastien Bourdais,French,Toro Rosso
+2009,20,0,0,nakajima,Kazuki Nakajima,Japanese,Williams
+2009,21,0,0,piquet_jr,Nelson Piquet Jr.,Brazilian,Renault
+2009,22,0,0,liuzzi,Vitantonio Liuzzi,Italian,Force India
+2009,23,0,0,grosjean,Romain Grosjean,French,Renault
+2009,24,0,0,alguersuari,Jaime Alguersuari,Spanish,Toro Rosso
+2009,25,0,0,badoer,Luca Badoer,Italian,Ferrari
+2010,1,256,5,vettel,Sebastian Vettel,German,Red Bull
+2010,2,252,5,alonso,Fernando Alonso,Spanish,Ferrari
+2010,3,242,4,webber,Mark Webber,Australian,Red Bull
+2010,4,240,3,hamilton,Lewis Hamilton,British,McLaren
+2010,5,214,2,button,Jenson Button,British,McLaren
+2010,6,144,0,massa,Felipe Massa,Brazilian,Ferrari
+2010,7,142,0,rosberg,Nico Rosberg,German,Mercedes
+2010,8,136,0,kubica,Robert Kubica,Polish,Renault
+2010,9,72,0,michael_schumacher,Michael Schumacher,German,Mercedes
+2010,10,47,0,barrichello,Rubens Barrichello,Brazilian,Williams
+2010,11,47,0,sutil,Adrian Sutil,German,Force India
+2010,12,32,0,kobayashi,Kamui Kobayashi,Japanese,Sauber
+2010,13,27,0,petrov,Vitaly Petrov,Russian,Renault
+2010,14,22,0,hulkenberg,Nico Hülkenberg,German,Williams
+2010,15,21,0,liuzzi,Vitantonio Liuzzi,Italian,Force India
+2010,16,8,0,buemi,Sébastien Buemi,Swiss,Toro Rosso
+2010,17,6,0,rosa,Pedro de la Rosa,Spanish,Sauber
+2010,18,6,0,heidfeld,Nick Heidfeld,German,Sauber
+2010,19,5,0,alguersuari,Jaime Alguersuari,Spanish,Toro Rosso
+2010,20,0,0,kovalainen,Heikki Kovalainen,Finnish,Lotus
+2010,21,0,0,trulli,Jarno Trulli,Italian,Lotus
+2010,22,0,0,chandhok,Karun Chandhok,Indian,HRT
+2010,23,0,0,bruno_senna,Bruno Senna,Brazilian,HRT
+2010,24,0,0,grassi,Lucas di Grassi,Brazilian,Virgin
+2010,25,0,0,glock,Timo Glock,German,Virgin
+2010,26,0,0,yamamoto,Sakon Yamamoto,Japanese,HRT
+2010,27,0,0,klien,Christian Klien,Austrian,HRT
+2011,1,392,11,vettel,Sebastian Vettel,German,Red Bull
+2011,2,270,3,button,Jenson Button,British,McLaren
+2011,3,258,1,webber,Mark Webber,Australian,Red Bull
+2011,4,257,1,alonso,Fernando Alonso,Spanish,Ferrari
+2011,5,227,3,hamilton,Lewis Hamilton,British,McLaren
+2011,6,118,0,massa,Felipe Massa,Brazilian,Ferrari
+2011,7,89,0,rosberg,Nico Rosberg,German,Mercedes
+2011,8,76,0,michael_schumacher,Michael Schumacher,German,Mercedes
+2011,9,42,0,sutil,Adrian Sutil,German,Force India
+2011,10,37,0,petrov,Vitaly Petrov,Russian,Renault
+2011,11,34,0,heidfeld,Nick Heidfeld,German,Renault
+2011,12,30,0,kobayashi,Kamui Kobayashi,Japanese,Sauber
+2011,13,27,0,resta,Paul di Resta,British,Force India
+2011,14,26,0,alguersuari,Jaime Alguersuari,Spanish,Toro Rosso
+2011,15,15,0,buemi,Sébastien Buemi,Swiss,Toro Rosso
+2011,16,14,0,perez,Sergio Pérez,Mexican,Sauber
+2011,17,4,0,barrichello,Rubens Barrichello,Brazilian,Williams
+2011,18,2,0,bruno_senna,Bruno Senna,Brazilian,Renault
+2011,19,1,0,maldonado,Pastor Maldonado,Venezuelan,Williams
+2011,20,0,0,rosa,Pedro de la Rosa,Spanish,Sauber
+2011,21,0,0,trulli,Jarno Trulli,Italian,Lotus
+2011,22,0,0,kovalainen,Heikki Kovalainen,Finnish,Lotus
+2011,23,0,0,liuzzi,Vitantonio Liuzzi,Italian,HRT
+2011,24,0,0,ambrosio,Jérôme d'Ambrosio,Belgian,Virgin
+2011,25,0,0,glock,Timo Glock,German,Virgin
+2011,26,0,0,karthikeyan,Narain Karthikeyan,Indian,HRT
+2011,27,0,0,ricciardo,Daniel Ricciardo,Australian,HRT
+2011,28,0,0,chandhok,Karun Chandhok,Indian,Lotus
+2012,1,281,5,vettel,Sebastian Vettel,German,Red Bull
+2012,2,278,3,alonso,Fernando Alonso,Spanish,Ferrari
+2012,3,207,1,raikkonen,Kimi Räikkönen,Finnish,Lotus F1
+2012,4,190,4,hamilton,Lewis Hamilton,British,McLaren
+2012,5,188,3,button,Jenson Button,British,McLaren
+2012,6,179,2,webber,Mark Webber,Australian,Red Bull
+2012,7,122,0,massa,Felipe Massa,Brazilian,Ferrari
+2012,8,96,0,grosjean,Romain Grosjean,French,Lotus F1
+2012,9,93,1,rosberg,Nico Rosberg,German,Mercedes
+2012,10,66,0,perez,Sergio Pérez,Mexican,Sauber
+2012,11,63,0,hulkenberg,Nico Hülkenberg,German,Force India
+2012,12,60,0,kobayashi,Kamui Kobayashi,Japanese,Sauber
+2012,13,49,0,michael_schumacher,Michael Schumacher,German,Mercedes
+2012,14,46,0,resta,Paul di Resta,British,Force India
+2012,15,45,1,maldonado,Pastor Maldonado,Venezuelan,Williams
+2012,16,31,0,bruno_senna,Bruno Senna,Brazilian,Williams
+2012,17,16,0,vergne,Jean-Éric Vergne,French,Toro Rosso
+2012,18,10,0,ricciardo,Daniel Ricciardo,Australian,Toro Rosso
+2012,19,0,0,petrov,Vitaly Petrov,Russian,Caterham
+2012,20,0,0,glock,Timo Glock,German,Marussia
+2012,21,0,0,pic,Charles Pic,French,Marussia
+2012,22,0,0,kovalainen,Heikki Kovalainen,Finnish,Caterham
+2012,23,0,0,ambrosio,Jérôme d'Ambrosio,Belgian,Lotus F1
+2012,24,0,0,karthikeyan,Narain Karthikeyan,Indian,HRT
+2012,25,0,0,rosa,Pedro de la Rosa,Spanish,HRT
+2013,1,397,13,vettel,Sebastian Vettel,German,Red Bull
+2013,2,242,2,alonso,Fernando Alonso,Spanish,Ferrari
+2013,3,199,0,webber,Mark Webber,Australian,Red Bull
+2013,4,189,1,hamilton,Lewis Hamilton,British,Mercedes
+2013,5,183,1,raikkonen,Kimi Räikkönen,Finnish,Lotus F1
+2013,6,171,2,rosberg,Nico Rosberg,German,Mercedes
+2013,7,132,0,grosjean,Romain Grosjean,French,Lotus F1
+2013,8,112,0,massa,Felipe Massa,Brazilian,Ferrari
+2013,9,73,0,button,Jenson Button,British,McLaren
+2013,10,51,0,hulkenberg,Nico Hülkenberg,German,Sauber
+2013,11,49,0,perez,Sergio Pérez,Mexican,McLaren
+2013,12,48,0,resta,Paul di Resta,British,Force India
+2013,13,29,0,sutil,Adrian Sutil,German,Force India
+2013,14,20,0,ricciardo,Daniel Ricciardo,Australian,Toro Rosso
+2013,15,13,0,vergne,Jean-Éric Vergne,French,Toro Rosso
+2013,16,6,0,gutierrez,Esteban Gutiérrez,Mexican,Sauber
+2013,17,4,0,bottas,Valtteri Bottas,Finnish,Williams
+2013,18,1,0,maldonado,Pastor Maldonado,Venezuelan,Williams
+2013,19,0,0,jules_bianchi,Jules Bianchi,French,Marussia
+2013,20,0,0,pic,Charles Pic,French,Caterham
+2013,21,0,0,garde,Giedo van der Garde,Dutch,Caterham
+2013,22,0,0,kovalainen,Heikki Kovalainen,Finnish,Lotus F1
+2013,23,0,0,chilton,Max Chilton,British,Marussia
+2014,1,384,11,hamilton,Lewis Hamilton,British,Mercedes
+2014,2,317,5,rosberg,Nico Rosberg,German,Mercedes
+2014,3,238,3,ricciardo,Daniel Ricciardo,Australian,Red Bull
+2014,4,186,0,bottas,Valtteri Bottas,Finnish,Williams
+2014,5,167,0,vettel,Sebastian Vettel,German,Red Bull
+2014,6,161,0,alonso,Fernando Alonso,Spanish,Ferrari
+2014,7,134,0,massa,Felipe Massa,Brazilian,Williams
+2014,8,126,0,button,Jenson Button,British,McLaren
+2014,9,96,0,hulkenberg,Nico Hülkenberg,German,Force India
+2014,10,59,0,perez,Sergio Pérez,Mexican,Force India
+2014,11,55,0,kevin_magnussen,Kevin Magnussen,Danish,McLaren
+2014,12,55,0,raikkonen,Kimi Räikkönen,Finnish,Ferrari
+2014,13,22,0,vergne,Jean-Éric Vergne,French,Toro Rosso
+2014,14,8,0,grosjean,Romain Grosjean,French,Lotus F1
+2014,15,8,0,kvyat,Daniil Kvyat,Russian,Toro Rosso
+2014,16,2,0,maldonado,Pastor Maldonado,Venezuelan,Lotus F1
+2014,17,2,0,jules_bianchi,Jules Bianchi,French,Marussia
+2014,18,0,0,sutil,Adrian Sutil,German,Sauber
+2014,19,0,0,ericsson,Marcus Ericsson,Swedish,Caterham
+2014,20,0,0,gutierrez,Esteban Gutiérrez,Mexican,Sauber
+2014,21,0,0,chilton,Max Chilton,British,Marussia
+2014,22,0,0,kobayashi,Kamui Kobayashi,Japanese,Caterham
+2014,23,0,0,stevens,Will Stevens,British,Caterham
+2014,,0,0,lotterer,André Lotterer,German,Caterham
+2015,1,381,10,hamilton,Lewis Hamilton,British,Mercedes
+2015,2,322,6,rosberg,Nico Rosberg,German,Mercedes
+2015,3,278,3,vettel,Sebastian Vettel,German,Ferrari
+2015,4,150,0,raikkonen,Kimi Räikkönen,Finnish,Ferrari
+2015,5,136,0,bottas,Valtteri Bottas,Finnish,Williams
+2015,6,121,0,massa,Felipe Massa,Brazilian,Williams
+2015,7,95,0,kvyat,Daniil Kvyat,Russian,Red Bull
+2015,8,92,0,ricciardo,Daniel Ricciardo,Australian,Red Bull
+2015,9,78,0,perez,Sergio Pérez,Mexican,Force India
+2015,10,58,0,hulkenberg,Nico Hülkenberg,German,Force India
+2015,11,51,0,grosjean,Romain Grosjean,French,Lotus F1
+2015,12,49,0,max_verstappen,Max Verstappen,Dutch,Toro Rosso
+2015,13,27,0,nasr,Felipe Nasr,Brazilian,Sauber
+2015,14,27,0,maldonado,Pastor Maldonado,Venezuelan,Lotus F1
+2015,15,18,0,sainz,Carlos Sainz,Spanish,Toro Rosso
+2015,16,16,0,button,Jenson Button,British,McLaren
+2015,17,11,0,alonso,Fernando Alonso,Spanish,McLaren
+2015,18,9,0,ericsson,Marcus Ericsson,Swedish,Sauber
+2015,19,0,0,merhi,Roberto Merhi,Spanish,Manor Marussia
+2015,20,0,0,rossi,Alexander Rossi,American,Manor Marussia
+2015,21,0,0,stevens,Will Stevens,British,Manor Marussia
+2015,,0,0,kevin_magnussen,Kevin Magnussen,Danish,McLaren
+2016,1,385,9,rosberg,Nico Rosberg,German,Mercedes
+2016,2,380,10,hamilton,Lewis Hamilton,British,Mercedes
+2016,3,256,1,ricciardo,Daniel Ricciardo,Australian,Red Bull
+2016,4,212,0,vettel,Sebastian Vettel,German,Ferrari
+2016,5,204,1,max_verstappen,Max Verstappen,Dutch,Red Bull
+2016,6,186,0,raikkonen,Kimi Räikkönen,Finnish,Ferrari
+2016,7,101,0,perez,Sergio Pérez,Mexican,Force India
+2016,8,85,0,bottas,Valtteri Bottas,Finnish,Williams
+2016,9,72,0,hulkenberg,Nico Hülkenberg,German,Force India
+2016,10,54,0,alonso,Fernando Alonso,Spanish,McLaren
+2016,11,53,0,massa,Felipe Massa,Brazilian,Williams
+2016,12,46,0,sainz,Carlos Sainz,Spanish,Toro Rosso
+2016,13,29,0,grosjean,Romain Grosjean,French,Haas F1 Team
+2016,14,25,0,kvyat,Daniil Kvyat,Russian,Toro Rosso
+2016,15,21,0,button,Jenson Button,British,McLaren
+2016,16,7,0,kevin_magnussen,Kevin Magnussen,Danish,Renault
+2016,17,2,0,nasr,Felipe Nasr,Brazilian,Sauber
+2016,18,1,0,jolyon_palmer,Jolyon Palmer,British,Renault
+2016,19,1,0,wehrlein,Pascal Wehrlein,German,Manor Marussia
+2016,20,1,0,vandoorne,Stoffel Vandoorne,Belgian,McLaren
+2016,21,0,0,gutierrez,Esteban Gutiérrez,Mexican,Haas F1 Team
+2016,22,0,0,ericsson,Marcus Ericsson,Swedish,Sauber
+2016,23,0,0,ocon,Esteban Ocon,French,Manor Marussia
+2016,24,0,0,haryanto,Rio Haryanto,Indonesian,Manor Marussia
+2017,1,363,9,hamilton,Lewis Hamilton,British,Mercedes
+2017,2,317,5,vettel,Sebastian Vettel,German,Ferrari
+2017,3,305,3,bottas,Valtteri Bottas,Finnish,Mercedes
+2017,4,205,0,raikkonen,Kimi Räikkönen,Finnish,Ferrari
+2017,5,200,1,ricciardo,Daniel Ricciardo,Australian,Red Bull
+2017,6,168,2,max_verstappen,Max Verstappen,Dutch,Red Bull
+2017,7,100,0,perez,Sergio Pérez,Mexican,Force India
+2017,8,87,0,ocon,Esteban Ocon,French,Force India
+2017,9,54,0,sainz,Carlos Sainz,Spanish,Renault
+2017,10,43,0,hulkenberg,Nico Hülkenberg,German,Renault
+2017,11,43,0,massa,Felipe Massa,Brazilian,Williams
+2017,12,40,0,stroll,Lance Stroll,Canadian,Williams
+2017,13,28,0,grosjean,Romain Grosjean,French,Haas F1 Team
+2017,14,19,0,kevin_magnussen,Kevin Magnussen,Danish,Haas F1 Team
+2017,15,17,0,alonso,Fernando Alonso,Spanish,McLaren
+2017,16,13,0,vandoorne,Stoffel Vandoorne,Belgian,McLaren
+2017,17,8,0,jolyon_palmer,Jolyon Palmer,British,Renault
+2017,18,5,0,wehrlein,Pascal Wehrlein,German,Sauber
+2017,19,5,0,kvyat,Daniil Kvyat,Russian,Toro Rosso
+2017,20,0,0,ericsson,Marcus Ericsson,Swedish,Sauber
+2017,21,0,0,gasly,Pierre Gasly,French,Toro Rosso
+2017,22,0,0,giovinazzi,Antonio Giovinazzi,Italian,Sauber
+2017,23,0,0,brendon_hartley,Brendon Hartley,New Zealander,Toro Rosso
+2017,,0,0,button,Jenson Button,British,McLaren
+2017,,0,0,resta,Paul di Resta,British,Williams
+2018,1,408,11,hamilton,Lewis Hamilton,British,Mercedes
+2018,2,320,5,vettel,Sebastian Vettel,German,Ferrari
+2018,3,251,1,raikkonen,Kimi Räikkönen,Finnish,Ferrari
+2018,4,249,2,max_verstappen,Max Verstappen,Dutch,Red Bull
+2018,5,247,0,bottas,Valtteri Bottas,Finnish,Mercedes
+2018,6,170,2,ricciardo,Daniel Ricciardo,Australian,Red Bull
+2018,7,69,0,hulkenberg,Nico Hülkenberg,German,Renault
+2018,8,62,0,perez,Sergio Pérez,Mexican,Force India
+2018,9,56,0,kevin_magnussen,Kevin Magnussen,Danish,Haas F1 Team
+2018,10,53,0,sainz,Carlos Sainz,Spanish,Renault
+2018,11,50,0,alonso,Fernando Alonso,Spanish,McLaren
+2018,12,49,0,ocon,Esteban Ocon,French,Force India
+2018,13,39,0,leclerc,Charles Leclerc,Monegasque,Sauber
+2018,14,37,0,grosjean,Romain Grosjean,French,Haas F1 Team
+2018,15,29,0,gasly,Pierre Gasly,French,Toro Rosso
+2018,16,12,0,vandoorne,Stoffel Vandoorne,Belgian,McLaren
+2018,17,9,0,ericsson,Marcus Ericsson,Swedish,Sauber
+2018,18,6,0,stroll,Lance Stroll,Canadian,Williams
+2018,19,4,0,brendon_hartley,Brendon Hartley,New Zealander,Toro Rosso
+2018,20,1,0,sirotkin,Sergey Sirotkin,Russian,Williams
+2019,1,413,11,hamilton,Lewis Hamilton,British,Mercedes
+2019,2,326,4,bottas,Valtteri Bottas,Finnish,Mercedes
+2019,3,278,3,max_verstappen,Max Verstappen,Dutch,Red Bull
+2019,4,264,2,leclerc,Charles Leclerc,Monegasque,Ferrari
+2019,5,240,1,vettel,Sebastian Vettel,German,Ferrari
+2019,6,96,0,sainz,Carlos Sainz,Spanish,McLaren
+2019,7,95,0,gasly,Pierre Gasly,French,Toro Rosso
+2019,8,92,0,albon,Alexander Albon,Thai,Red Bull
+2019,9,54,0,ricciardo,Daniel Ricciardo,Australian,Renault
+2019,10,52,0,perez,Sergio Pérez,Mexican,Racing Point
+2019,11,49,0,norris,Lando Norris,British,McLaren
+2019,12,43,0,raikkonen,Kimi Räikkönen,Finnish,Alfa Romeo
+2019,13,37,0,kvyat,Daniil Kvyat,Russian,Toro Rosso
+2019,14,37,0,hulkenberg,Nico Hülkenberg,German,Renault
+2019,15,21,0,stroll,Lance Stroll,Canadian,Racing Point
+2019,16,20,0,kevin_magnussen,Kevin Magnussen,Danish,Haas F1 Team
+2019,17,14,0,giovinazzi,Antonio Giovinazzi,Italian,Alfa Romeo
+2019,18,8,0,grosjean,Romain Grosjean,French,Haas F1 Team
+2019,19,1,0,kubica,Robert Kubica,Polish,Williams
+2019,20,0,0,russell,George Russell,British,Williams
+2020,1,347,11,hamilton,Lewis Hamilton,British,Mercedes
+2020,2,223,2,bottas,Valtteri Bottas,Finnish,Mercedes
+2020,3,214,2,max_verstappen,Max Verstappen,Dutch,Red Bull
+2020,4,125,1,perez,Sergio Pérez,Mexican,Racing Point
+2020,5,119,0,ricciardo,Daniel Ricciardo,Australian,Renault
+2020,6,105,0,sainz,Carlos Sainz,Spanish,McLaren
+2020,7,105,0,albon,Alexander Albon,Thai,Red Bull
+2020,8,98,0,leclerc,Charles Leclerc,Monegasque,Ferrari
+2020,9,97,0,norris,Lando Norris,British,McLaren
+2020,10,75,1,gasly,Pierre Gasly,French,AlphaTauri
+2020,11,75,0,stroll,Lance Stroll,Canadian,Racing Point
+2020,12,62,0,ocon,Esteban Ocon,French,Renault
+2020,13,33,0,vettel,Sebastian Vettel,German,Ferrari
+2020,14,32,0,kvyat,Daniil Kvyat,Russian,AlphaTauri
+2020,15,10,0,hulkenberg,Nico Hülkenberg,German,Racing Point
+2020,16,4,0,raikkonen,Kimi Räikkönen,Finnish,Alfa Romeo
+2020,17,4,0,giovinazzi,Antonio Giovinazzi,Italian,Alfa Romeo
+2020,18,3,0,russell,George Russell,British,Mercedes
+2020,19,2,0,grosjean,Romain Grosjean,French,Haas F1 Team
+2020,20,1,0,kevin_magnussen,Kevin Magnussen,Danish,Haas F1 Team
+2020,21,0,0,latifi,Nicholas Latifi,Canadian,Williams
+2020,22,0,0,aitken,Jack Aitken,British,Williams
+2020,23,0,0,pietro_fittipaldi,Pietro Fittipaldi,Brazilian,Haas F1 Team
+2021,1,395.5,10,max_verstappen,Max Verstappen,Dutch,Red Bull
+2021,2,387.5,8,hamilton,Lewis Hamilton,British,Mercedes
+2021,3,226,1,bottas,Valtteri Bottas,Finnish,Mercedes
+2021,4,190,1,perez,Sergio Pérez,Mexican,Red Bull
+2021,5,164.5,0,sainz,Carlos Sainz,Spanish,Ferrari
+2021,6,160,0,norris,Lando Norris,British,McLaren
+2021,7,159,0,leclerc,Charles Leclerc,Monegasque,Ferrari
+2021,8,115,1,ricciardo,Daniel Ricciardo,Australian,McLaren
+2021,9,110,0,gasly,Pierre Gasly,French,AlphaTauri
+2021,10,81,0,alonso,Fernando Alonso,Spanish,Alpine F1 Team
+2021,11,74,1,ocon,Esteban Ocon,French,Alpine F1 Team
+2021,12,43,0,vettel,Sebastian Vettel,German,Aston Martin
+2021,13,34,0,stroll,Lance Stroll,Canadian,Aston Martin
+2021,14,32,0,tsunoda,Yuki Tsunoda,Japanese,AlphaTauri
+2021,15,16,0,russell,George Russell,British,Williams
+2021,16,10,0,raikkonen,Kimi Räikkönen,Finnish,Alfa Romeo
+2021,17,7,0,latifi,Nicholas Latifi,Canadian,Williams
+2021,18,3,0,giovinazzi,Antonio Giovinazzi,Italian,Alfa Romeo
+2021,19,0,0,mick_schumacher,Mick Schumacher,German,Haas F1 Team
+2021,20,0,0,kubica,Robert Kubica,Polish,Alfa Romeo
+2021,21,0,0,mazepin,Nikita Mazepin,Russian,Haas F1 Team
+2022,1,454,15,max_verstappen,Max Verstappen,Dutch,Red Bull
+2022,2,308,3,leclerc,Charles Leclerc,Monegasque,Ferrari
+2022,3,305,2,perez,Sergio Pérez,Mexican,Red Bull
+2022,4,275,1,russell,George Russell,British,Mercedes
+2022,5,246,1,sainz,Carlos Sainz,Spanish,Ferrari
+2022,6,240,0,hamilton,Lewis Hamilton,British,Mercedes
+2022,7,122,0,norris,Lando Norris,British,McLaren
+2022,8,92,0,ocon,Esteban Ocon,French,Alpine F1 Team
+2022,9,81,0,alonso,Fernando Alonso,Spanish,Alpine F1 Team
+2022,10,49,0,bottas,Valtteri Bottas,Finnish,Alfa Romeo
+2022,11,37,0,ricciardo,Daniel Ricciardo,Australian,McLaren
+2022,12,37,0,vettel,Sebastian Vettel,German,Aston Martin
+2022,13,25,0,kevin_magnussen,Kevin Magnussen,Danish,Haas F1 Team
+2022,14,23,0,gasly,Pierre Gasly,French,AlphaTauri
+2022,15,18,0,stroll,Lance Stroll,Canadian,Aston Martin
+2022,16,12,0,mick_schumacher,Mick Schumacher,German,Haas F1 Team
+2022,17,12,0,tsunoda,Yuki Tsunoda,Japanese,AlphaTauri
+2022,18,6,0,zhou,Guanyu Zhou,Chinese,Alfa Romeo
+2022,19,4,0,albon,Alexander Albon,Thai,Williams
+2022,20,2,0,latifi,Nicholas Latifi,Canadian,Williams
+2022,21,2,0,de_vries,Nyck de Vries,Dutch,Williams
+2022,22,0,0,hulkenberg,Nico Hülkenberg,German,Aston Martin
+2023,1,575,19,max_verstappen,Max Verstappen,Dutch,Red Bull
+2023,2,285,2,perez,Sergio Pérez,Mexican,Red Bull
+2023,3,234,0,hamilton,Lewis Hamilton,British,Mercedes
+2023,4,206,0,alonso,Fernando Alonso,Spanish,Aston Martin
+2023,5,206,0,leclerc,Charles Leclerc,Monegasque,Ferrari
+2023,6,205,0,norris,Lando Norris,British,McLaren
+2023,7,200,1,sainz,Carlos Sainz,Spanish,Ferrari
+2023,8,175,0,russell,George Russell,British,Mercedes
+2023,9,97,0,piastri,Oscar Piastri,Australian,McLaren
+2023,10,74,0,stroll,Lance Stroll,Canadian,Aston Martin
+2023,11,62,0,gasly,Pierre Gasly,French,Alpine F1 Team
+2023,12,58,0,ocon,Esteban Ocon,French,Alpine F1 Team
+2023,13,27,0,albon,Alexander Albon,Thai,Williams
+2023,14,17,0,tsunoda,Yuki Tsunoda,Japanese,AlphaTauri
+2023,15,10,0,bottas,Valtteri Bottas,Finnish,Alfa Romeo
+2023,16,9,0,hulkenberg,Nico Hülkenberg,German,Haas F1 Team
+2023,17,6,0,ricciardo,Daniel Ricciardo,Australian,AlphaTauri
+2023,18,6,0,zhou,Guanyu Zhou,Chinese,Alfa Romeo
+2023,19,3,0,kevin_magnussen,Kevin Magnussen,Danish,Haas F1 Team
+2023,20,2,0,lawson,Liam Lawson,New Zealander,AlphaTauri
+2023,21,1,0,sargeant,Logan Sargeant,American,Williams
+2023,22,0,0,de_vries,Nyck de Vries,Dutch,AlphaTauri
+2024,1,437,9,max_verstappen,Max Verstappen,Dutch,Red Bull
+2024,2,374,4,norris,Lando Norris,British,McLaren
+2024,3,356,3,leclerc,Charles Leclerc,Monegasque,Ferrari
+2024,4,292,2,piastri,Oscar Piastri,Australian,McLaren
+2024,5,290,2,sainz,Carlos Sainz,Spanish,Ferrari
+2024,6,245,2,russell,George Russell,British,Mercedes
+2024,7,223,2,hamilton,Lewis Hamilton,British,Mercedes
+2024,8,152,0,perez,Sergio Pérez,Mexican,Red Bull
+2024,9,70,0,alonso,Fernando Alonso,Spanish,Aston Martin
+2024,10,42,0,gasly,Pierre Gasly,French,Alpine F1 Team
+2024,11,41,0,hulkenberg,Nico Hülkenberg,German,Haas F1 Team
+2024,12,30,0,tsunoda,Yuki Tsunoda,Japanese,RB F1 Team
+2024,13,24,0,stroll,Lance Stroll,Canadian,Aston Martin
+2024,14,23,0,ocon,Esteban Ocon,French,Alpine F1 Team
+2024,15,16,0,kevin_magnussen,Kevin Magnussen,Danish,Haas F1 Team
+2024,16,12,0,albon,Alexander Albon,Thai,Williams
+2024,17,12,0,ricciardo,Daniel Ricciardo,Australian,RB F1 Team
+2024,18,7,0,bearman,Oliver Bearman,British,Haas F1 Team
+2024,19,5,0,colapinto,Franco Colapinto,Argentine,Williams
+2024,20,4,0,zhou,Guanyu Zhou,Chinese,Sauber
+2024,21,4,0,lawson,Liam Lawson,New Zealander,RB F1 Team
+2024,22,0,0,bottas,Valtteri Bottas,Finnish,Sauber
+2024,23,0,0,sargeant,Logan Sargeant,American,Williams
+2024,24,0,0,doohan,Jack Doohan,Australian,Alpine F1 Team
+2025,1,423,7,norris,Lando Norris,British,McLaren
+2025,2,421,8,max_verstappen,Max Verstappen,Dutch,Red Bull
+2025,3,410,7,piastri,Oscar Piastri,Australian,McLaren
+2025,4,319,2,russell,George Russell,British,Mercedes
+2025,5,242,0,leclerc,Charles Leclerc,Monegasque,Ferrari
+2025,6,156,0,hamilton,Lewis Hamilton,British,Ferrari
+2025,7,150,0,antonelli,Andrea Kimi Antonelli,Italian,Mercedes
+2025,8,73,0,albon,Alexander Albon,Thai,Williams
+2025,9,64,0,sainz,Carlos Sainz,Spanish,Williams
+2025,10,56,0,alonso,Fernando Alonso,Spanish,Aston Martin
+2025,11,51,0,hulkenberg,Nico Hülkenberg,German,Sauber
+2025,12,51,0,hadjar,Isack Hadjar,French,RB F1 Team
+2025,13,41,0,bearman,Oliver Bearman,British,Haas F1 Team
+2025,14,38,0,lawson,Liam Lawson,New Zealander,RB F1 Team
+2025,15,38,0,ocon,Esteban Ocon,French,Haas F1 Team
+2025,16,33,0,stroll,Lance Stroll,Canadian,Aston Martin
+2025,17,33,0,tsunoda,Yuki Tsunoda,Japanese,Red Bull
+2025,18,22,0,gasly,Pierre Gasly,French,Alpine F1 Team
+2025,19,19,0,bortoleto,Gabriel Bortoleto,Brazilian,Sauber
+2025,20,0,0,colapinto,Franco Colapinto,Argentine,Alpine F1 Team
+2025,21,0,0,doohan,Jack Doohan,Australian,Alpine F1 Team
+2026,1,156,5,antonelli,Andrea Kimi Antonelli,Italian,Mercedes
+2026,2,90,0,hamilton,Lewis Hamilton,British,Ferrari
+2026,3,88,1,russell,George Russell,British,Mercedes
+2026,4,75,0,leclerc,Charles Leclerc,Monegasque,Ferrari
+2026,5,60,0,piastri,Oscar Piastri,Australian,McLaren
+2026,6,58,0,norris,Lando Norris,British,McLaren
+2026,7,43,0,max_verstappen,Max Verstappen,Dutch,Red Bull
+2026,8,29,0,hadjar,Isack Hadjar,French,Red Bull
+2026,9,26,0,lawson,Liam Lawson,New Zealander,RB F1 Team
+2026,10,26,0,gasly,Pierre Gasly,French,Alpine F1 Team
+2026,11,18,0,bearman,Oliver Bearman,British,Haas F1 Team
+2026,12,15,0,colapinto,Franco Colapinto,Argentine,Alpine F1 Team
+2026,13,13,0,arvid_lindblad,Arvid Lindblad,British,RB F1 Team
+2026,14,6,0,sainz,Carlos Sainz,Spanish,Williams
+2026,15,5,0,albon,Alexander Albon,Thai,Williams
+2026,16,3,0,ocon,Esteban Ocon,French,Haas F1 Team
+2026,17,2,0,bortoleto,Gabriel Bortoleto,Brazilian,Audi
+2026,18,1,0,alonso,Fernando Alonso,Spanish,Aston Martin
+2026,19,0,0,hulkenberg,Nico Hülkenberg,German,Audi
+2026,20,0,0,bottas,Valtteri Bottas,Finnish,Cadillac F1 Team
+2026,21,0,0,perez,Sergio Pérez,Mexican,Cadillac F1 Team
+2026,22,0,0,stroll,Lance Stroll,Canadian,Aston Martin

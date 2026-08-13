@@ -1,0 +1,21 @@
+season,round,race_name,driver_id,constructor_id,grid,predicted_finish_position,predicted_continuous_position,position
+2024,1,Bahrain Grand Prix,max_verstappen,red_bull,1,1,1.5895231736210023,1
+2024,1,Bahrain Grand Prix,leclerc,ferrari,2,2,3.113732091193408,4
+2024,1,Bahrain Grand Prix,russell,mercedes,3,3,3.281279915417695,5
+2024,1,Bahrain Grand Prix,sainz,ferrari,4,4,4.300374889522521,3
+2024,1,Bahrain Grand Prix,perez,red_bull,5,5,4.691049789660644,2
+2024,1,Bahrain Grand Prix,alonso,aston_martin,6,6,5.016303757754704,9
+2024,1,Bahrain Grand Prix,norris,mclaren,7,7,5.362658765552414,6
+2024,1,Bahrain Grand Prix,hamilton,mercedes,9,8,7.172725017063687,7
+2024,1,Bahrain Grand Prix,piastri,mclaren,8,9,8.257106861161361,8
+2024,1,Bahrain Grand Prix,stroll,aston_martin,12,10,8.922922198494636,10
+2024,1,Bahrain Grand Prix,tsunoda,rb,11,11,10.924129916923423,14
+2024,1,Bahrain Grand Prix,albon,williams,13,12,12.114153847069826,15
+2024,1,Bahrain Grand Prix,ocon,alpine,19,13,12.168021505563267,17
+2024,1,Bahrain Grand Prix,hulkenberg,haas,10,14,13.10174405324994,16
+2024,1,Bahrain Grand Prix,bottas,sauber,16,15,13.242396943928473,19
+2024,1,Bahrain Grand Prix,gasly,alpine,20,16,13.375345622698996,18
+2024,1,Bahrain Grand Prix,zhou,sauber,17,17,13.594309718663219,11
+2024,1,Bahrain Grand Prix,ricciardo,rb,14,18,14.26761681916269,13
+2024,1,Bahrain Grand Prix,sargeant,williams,18,19,14.409240429076366,20
+2024,1,Bahrain Grand Prix,kevin_magnussen,haas,15,20,15.654710751200298,12
